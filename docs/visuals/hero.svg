@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1150 480" role="img" aria-labelledby="t d">
+<title id="t">Porcelain Traverse UI</title><desc id="d">A turned blue-green ceramic tile and swept glaze reflection overlap brushed copper louver lines next to the Porcelain Traverse title.</desc>
+<defs>
+ <linearGradient id="sea" x2=".81" y2="1"><stop stop-color="#4c6b75"/><stop offset=".55" stop-color="#2f505e"/><stop offset="1" stop-color="#1b2c3a"/></linearGradient>
+ <linearGradient id="tile" x2=".74" y2="1"><stop stop-color="#dedfcb"/><stop offset=".43" stop-color="#a5c2b4"/><stop offset=".69" stop-color="#7aaba2"/><stop offset="1" stop-color="#4e7c87"/></linearGradient>
+ <linearGradient id="lip" x2="1" y2=".6"><stop stop-color="#eddbc0"/><stop offset=".5" stop-color="#b5a68f"/><stop offset="1" stop-color="#5a6e73"/></linearGradient>
+ <linearGradient id="copper" x2="1" y2=".9"><stop stop-color="#dfb182"/><stop offset=".26" stop-color="#af8069"/><stop offset=".55" stop-color="#55484a"/><stop offset=".77" stop-color="#a16d58"/><stop offset="1" stop-color="#58474a"/></linearGradient>
+ <linearGradient id="cast" x2=".9" y2=".5"><stop stop-color="#fff7ce" stop-opacity="0"/><stop offset=".39" stop-color="#fff7ce" stop-opacity=".66"/><stop offset=".58" stop-color="#fff7ce" stop-opacity=".23"/><stop offset="1" stop-color="#fff7ce" stop-opacity="0"/></linearGradient>
+ <pattern id="plate" width="7" height="11" patternUnits="userSpaceOnUse"><path d="M0 2h7M0 8h7M2 0v11m4-11v11" stroke="#c1d3cb" stroke-width=".45" opacity=".18"/></pattern>
+ <pattern id="craquelure" width="29" height="29" patternUnits="userSpaceOnUse"><path d="m0 5 10 4 8-9m-8 9 4 11-7 9m7-9 13 4 2-7m-9-17 4 8 5 2M0 23l7 6" fill="none" stroke="#375b68" stroke-width=".55" opacity=".42"/></pattern>
+ <clipPath id="cut"><rect x="649" y="78" width="308" height="303" rx="29"/></clipPath>
+ <radialGradient id="shadow"><stop stop-color="#101e2a" stop-opacity=".81"/><stop offset="1" stop-color="#111f2a" stop-opacity="0"/></radialGradient>
+</defs>
+<rect x="2" y="2" width="1146" height="476" rx="31" fill="url(#sea)" stroke="#b1c3ba" stroke-width="2"/>
+<rect x="20" y="20" width="1110" height="440" rx="18" fill="url(#plate)" stroke="#b4cccc" stroke-opacity=".36"/>
+<path d="M46 82V46h42m1018 36V46h-42M46 398v36h42m1018-36v36h-42" fill="none" stroke="#dcccc3" stroke-width="1.5" opacity=".75"/>
+<g font-family="system-ui,sans-serif" fill="#e2d4b4"><text x="77" y="110" font-size="15" letter-spacing="4.9">THE CERAMICS STUDIO / PT 01–08</text><text x="81" y="329" font-size="21" fill="#dce7dd">Glaze follows the brush.</text><text x="81" y="361" font-size="21" fill="#dce7dd">Heat follows the damper.</text><text x="81" y="415" font-size="13" letter-spacing="2.3">8 BROWSER-NATIVE INSTRUMENTS</text></g>
+<g font-family="Georgia,'Times New Roman',serif" fill="#f0ead7"><text x="72" y="210" font-size="86" letter-spacing="-4">Porcelain</text><text x="72" y="284" font-size="80" letter-spacing="-4">Traverse UI</text></g>
+<g stroke="#c5d5c8" fill="none" opacity=".35"><ellipse cx="825" cy="229" rx="232" ry="140"/><ellipse cx="825" cy="229" rx="247" ry="153"/><ellipse cx="825" cy="229" rx="263" ry="166"/></g>
+<g transform="translate(955 73) rotate(-9)"><rect width="87" height="280" rx="15" fill="#443b42" stroke="#92817a"/>
+ <path d="M12 27h62v17H12zm0 39h62v17H12zm0 39h62v17H12zm0 39h62v17H12zm0 39h62v17H12zm0 39h62v17H12z" fill="url(#copper)" stroke="#d6b08a" stroke-width=".75"/>
+ <path d="M18 33h48m-48 39h48m-48 39h48m-48 39h48m-48 39h48m-48 39h48" stroke="#f4cf94" opacity=".6"/>
+</g>
+<ellipse cx="816" cy="329" rx="236" ry="110" fill="url(#shadow)"/>
+<g transform="rotate(-13 803 229)">
+ <rect x="645" y="85" width="316" height="305" rx="31" fill="url(#lip)" stroke="#e1d3ab"/>
+ <rect x="649" y="78" width="308" height="303" rx="29" fill="url(#tile)" stroke="#dedcba" stroke-width="2"/>
+ <g clip-path="url(#cut)">
+  <rect x="649" y="78" width="308" height="303" fill="url(#craquelure)"/>
+  <path d="M685 225q55-101 124-106-9 80-60 109 78-45 145-13-48 53-108 50 8 73-40 102-31-40-21-109-55 30-81-8z" fill="#315e79" opacity=".89"/>
+  <path d="M711 208q69-46 123-38-24 41-62 58 85 9 101 54-57 29-105-2-28 58-72 60-7-54 21-96-46 5-44-20z" fill="#548a88" opacity=".87"/>
+  <path d="m697 286 76-68 70-34m-68 34-20 77" fill="none" stroke="#cbdbbb" stroke-width="2.2" opacity=".78"/>
+  <circle cx="766" cy="235" r="11" fill="#bc8268" stroke="#e4bd8f"/>
+  <path d="M620 290 793 81l62-1-173 229zm102 38L869 99l19 1-146 232Z" fill="url(#cast)"/>
+ </g>
+ <path d="M665 119V101h21m238 264h17v-20" fill="none" stroke="#e9e2c6" stroke-width="2"/>
+</g>
+</svg>
