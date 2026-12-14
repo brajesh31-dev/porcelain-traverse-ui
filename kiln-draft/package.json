@@ -1,0 +1,29 @@
+{
+  "name": "@brajesh31-dev/porcelain-traverse-ui-kiln-draft",
+  "version": "1.0.0",
+  "description": "Open a damper; the copper louvers turn before the heat current speeds through the chamber.",
+  "type": "module",
+  "author": "Brajesh Kumar",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/brajesh31-dev/porcelain-traverse-ui.git",
+    "directory": "kiln-draft"
+  },
+  "homepage": "https://brajesh31-dev.github.io/porcelain-traverse-ui/kiln-draft/",
+  "exports": {
+    ".": "./kiln-draft.js"
+  },
+  "engines": {
+    "node": ">=22"
+  },
+  "sideEffects": true,
+  "publishConfig": {
+    "access": "public"
+  },
+  "files": [
+    "kiln-draft.js",
+    "LICENSE",
+    "README.md"
+  ]
+}
