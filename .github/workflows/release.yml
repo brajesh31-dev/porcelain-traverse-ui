@@ -1,0 +1,84 @@
+name: Create verified Porcelain Traverse release
+on:
+  workflow_dispatch:
+    inputs:
+      release_tag:
+        description: New stable tag matching the local package versions
+        required: true
+        type: string
+      security_reviewed:
+        description: Confirm dependency, security and review queues were verified
+        required: true
+        default: false
+        type: boolean
+permissions:
+  actions: read
+  contents: write
+  issues: read
+  pull-requests: read
+concurrency:
+  group: porcelain-traverse-release
+  cancel-in-progress: false
+jobs:
+  release:
+    if: github.ref == 'refs/heads/main' && inputs.security_reviewed
+    runs-on: ubuntu-24.04
+    timeout-minutes: 18
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1
+        with:
+          persist-credentials: false
+          fetch-depth: 0
+      - uses: actions/setup-node@8fccf151e3ba8038c300f83b40c8fd1e94f9c5ce
+        with:
+          node-version: 24.14.0
+          package-manager-cache: false
+      - name: Verify exact main, checks, deployment and empty queues
+        env:
+          GH_TOKEN: ${{ github.token }}
+          RELEASE_TAG: ${{ inputs.release_tag }}
+        run: |
+          set -euo pipefail
+          [[ "$RELEASE_TAG" =~ ^v[0-9]+\.[0-9]+\.[0-9]+$ ]]
+          [[ "$(node -p '"v"+require("./package.json").version')" == "$RELEASE_TAG" ]]
+          [[ "$(gh api "repos/$GITHUB_REPOSITORY/branches/main" --jq .commit.sha)" == "$GITHUB_SHA" ]]
+          [[ -z "$(git tag --list "$RELEASE_TAG")" ]]
+          for workflow in verify.yml pages.yml; do
+            n=$(gh run list --workflow "$workflow" --branch main --commit "$GITHUB_SHA" --status success --limit 1 --json databaseId --jq length)
+            [[ "$n" == 1 ]]
+          done
+          repo_name=${GITHUB_REPOSITORY#*/}
+          curl --fail --silent --show-error --location --retry 4 "https://${GITHUB_REPOSITORY_OWNER,,}.github.io/$repo_name/version.json?sha=$GITHUB_SHA" |
+            node -e 'const a=JSON.parse(require("node:fs").readFileSync(0,"utf8"));require("node:assert/strict").equal(a.sha,process.env.GITHUB_SHA);require("node:assert/strict").equal("v"+a.version,process.env.RELEASE_TAG)'
+          for queue in issues pulls; do
+            count=$(gh api --paginate --slurp "repos/$GITHUB_REPOSITORY/$queue?state=open&per_page=100" | jq 'map(length) | add // 0')
+            [[ "$count" == 0 ]]
+          done
+      - run: npm test && npm run test:packages && npm run build
+      - name: Assemble release artifacts
+        run: |
+          set -euo pipefail
+          output=$(mktemp -d)
+          for path in . ./kiln-draft ./glaze-load ./tile-turn ./slip-reserve ./kiln-course ./cobalt-wash ./caliper-span ./quench-bath; do
+            npm pack "$path" --json --ignore-scripts --pack-destination "$output" >/dev/null
+          done
+          [[ $(find "$output" -name '*.tgz' -type f | wc -l) == 9 ]]
+          (cd dist && zip -q -r "$output/porcelain-traverse-browser.zip" .)
+          (cd "$output" && sha256sum porcelain-traverse-browser.zip *.tgz > SHA256SUMS && sha256sum -c SHA256SUMS)
+          echo "RELEASE_OUTPUT=$output" >> "$GITHUB_ENV"
+      - name: Create new stable release once
+        env:
+          GH_TOKEN: ${{ github.token }}
+          RELEASE_TAG: ${{ inputs.release_tag }}
+        run: |
+          set -euo pipefail
+          [[ "$(gh api "repos/$GITHUB_REPOSITORY/branches/main" --jq .commit.sha)" == "$GITHUB_SHA" ]]
+          for queue in issues pulls; do
+            count=$(gh api --paginate --slurp "repos/$GITHUB_REPOSITORY/$queue?state=open&per_page=100" | jq 'map(length) | add // 0')
+            [[ "$count" == 0 ]]
+          done
+          gh api -X POST "repos/$GITHUB_REPOSITORY/git/refs" -f "ref=refs/tags/$RELEASE_TAG" -f "sha=$GITHUB_SHA" >/dev/null
+          gh release create "$RELEASE_TAG" --verify-tag --title "Porcelain Traverse UI $RELEASE_TAG" --generate-notes "$RELEASE_OUTPUT/porcelain-traverse-browser.zip" "$RELEASE_OUTPUT/SHA256SUMS" "$RELEASE_OUTPUT"/*.tgz
+          [[ "$(gh api "repos/$GITHUB_REPOSITORY/commits/$RELEASE_TAG" --jq .sha)" == "$GITHUB_SHA" ]]
+          release=$(gh release view "$RELEASE_TAG" --json isDraft,isPrerelease,assets)
+          jq -e '.isDraft == false and .isPrerelease == false and (.assets|length) == 11' <<<"$release"
