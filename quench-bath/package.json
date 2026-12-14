@@ -1,0 +1,29 @@
+{
+  "name": "@brajesh31-dev/porcelain-traverse-ui-quench-bath",
+  "version": "1.0.0",
+  "description": "Change the modeled cooling level; tile warmth changes after the leading waterline and rings settle.",
+  "type": "module",
+  "author": "Brajesh Kumar",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/brajesh31-dev/porcelain-traverse-ui.git",
+    "directory": "quench-bath"
+  },
+  "homepage": "https://brajesh31-dev.github.io/porcelain-traverse-ui/quench-bath/",
+  "exports": {
+    ".": "./quench-bath.js"
+  },
+  "engines": {
+    "node": ">=22"
+  },
+  "sideEffects": true,
+  "publishConfig": {
+    "access": "public"
+  },
+  "files": [
+    "quench-bath.js",
+    "LICENSE",
+    "README.md"
+  ]
+}
