@@ -1,0 +1,29 @@
+{
+  "name": "@brajesh31-dev/porcelain-traverse-ui-cobalt-wash",
+  "version": "1.0.0",
+  "description": "Choose a glaze depth and compare pale, marine and deep underglaze fields as a separate reflection passes.",
+  "type": "module",
+  "author": "Brajesh Kumar",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/brajesh31-dev/porcelain-traverse-ui.git",
+    "directory": "cobalt-wash"
+  },
+  "homepage": "https://brajesh31-dev.github.io/porcelain-traverse-ui/cobalt-wash/",
+  "exports": {
+    ".": "./cobalt-wash.js"
+  },
+  "engines": {
+    "node": ">=22"
+  },
+  "sideEffects": true,
+  "publishConfig": {
+    "access": "public"
+  },
+  "files": [
+    "cobalt-wash.js",
+    "LICENSE",
+    "README.md"
+  ]
+}
