@@ -1,0 +1,29 @@
+{
+  "name": "@brajesh31-dev/porcelain-traverse-ui-slip-reserve",
+  "version": "1.0.0",
+  "description": "Hold or lift an ivory mask; the patterned slip wash reveals a reserved outline beneath it.",
+  "type": "module",
+  "author": "Brajesh Kumar",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/brajesh31-dev/porcelain-traverse-ui.git",
+    "directory": "slip-reserve"
+  },
+  "homepage": "https://brajesh31-dev.github.io/porcelain-traverse-ui/slip-reserve/",
+  "exports": {
+    ".": "./slip-reserve.js"
+  },
+  "engines": {
+    "node": ">=22"
+  },
+  "sideEffects": true,
+  "publishConfig": {
+    "access": "public"
+  },
+  "files": [
+    "slip-reserve.js",
+    "LICENSE",
+    "README.md"
+  ]
+}
