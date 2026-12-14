@@ -23,7 +23,7 @@ Open a louver and see copper move before the heat follows. Move the glaze brush 
 
 ## Choreography study
 
-![Chromium sample frames showing stone, pigment and fabric responding to input](docs/visuals/contact-study.png)
+![Chromium sample frames showing kiln louvers, glaze transfer, and a rising quench waterline](docs/visuals/contact-study.png)
 
 The glaze brush leads its ceramic coating. The damper opens as warm current follows. Shelf switches act independently, and the cooling control changes a visible waterline and tile tone. The motion is illustrative, not an accurate historical tool or thermal simulation or an external confirmation. See [material notes and sources](docs/MATERIALS.md).
 
