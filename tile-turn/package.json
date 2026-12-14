@@ -1,0 +1,29 @@
+{
+  "name": "@brajesh31-dev/porcelain-traverse-ui-tile-turn",
+  "version": "1.0.0",
+  "description": "Rotate a hand-painted tile by quarter-turns; the motif and cast shadow move together.",
+  "type": "module",
+  "author": "Brajesh Kumar",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/brajesh31-dev/porcelain-traverse-ui.git",
+    "directory": "tile-turn"
+  },
+  "homepage": "https://brajesh31-dev.github.io/porcelain-traverse-ui/tile-turn/",
+  "exports": {
+    ".": "./tile-turn.js"
+  },
+  "engines": {
+    "node": ">=22"
+  },
+  "sideEffects": true,
+  "publishConfig": {
+    "access": "public"
+  },
+  "files": [
+    "tile-turn.js",
+    "LICENSE",
+    "README.md"
+  ]
+}
