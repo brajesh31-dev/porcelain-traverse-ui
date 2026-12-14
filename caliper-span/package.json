@@ -1,0 +1,29 @@
+{
+  "name": "@brajesh31-dev/porcelain-traverse-ui-caliper-span",
+  "version": "1.0.0",
+  "description": "Measure horizontal and vertical tile size with independent jaws and etched guides.",
+  "type": "module",
+  "author": "Brajesh Kumar",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/brajesh31-dev/porcelain-traverse-ui.git",
+    "directory": "caliper-span"
+  },
+  "homepage": "https://brajesh31-dev.github.io/porcelain-traverse-ui/caliper-span/",
+  "exports": {
+    ".": "./caliper-span.js"
+  },
+  "engines": {
+    "node": ">=22"
+  },
+  "sideEffects": true,
+  "publishConfig": {
+    "access": "public"
+  },
+  "files": [
+    "caliper-span.js",
+    "LICENSE",
+    "README.md"
+  ]
+}
