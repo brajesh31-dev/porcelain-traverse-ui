@@ -1,0 +1,53 @@
+{
+  "name": "@brajesh31-dev/porcelain-traverse-ui",
+  "version": "1.0.0",
+  "description": "Eight browser-native instruments in an imagined ceramics studio: kiln dials, cobalt wash, glaze tools and measured tiles.",
+  "type": "module",
+  "author": "Brajesh Kumar",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/brajesh31-dev/porcelain-traverse-ui.git"
+  },
+  "homepage": "https://brajesh31-dev.github.io/porcelain-traverse-ui/",
+  "exports": {
+    ".": "./porcelain-traverse-ui.js",
+    "./kiln-draft": "./kiln-draft/kiln-draft.js",
+    "./glaze-load": "./glaze-load/glaze-load.js",
+    "./tile-turn": "./tile-turn/tile-turn.js",
+    "./slip-reserve": "./slip-reserve/slip-reserve.js",
+    "./kiln-course": "./kiln-course/kiln-course.js",
+    "./cobalt-wash": "./cobalt-wash/cobalt-wash.js",
+    "./caliper-span": "./caliper-span/caliper-span.js",
+    "./quench-bath": "./quench-bath/quench-bath.js"
+  },
+  "engines": {
+    "node": ">=22"
+  },
+  "sideEffects": true,
+  "publishConfig": {
+    "access": "public"
+  },
+  "files": [
+    "porcelain-traverse-ui.js",
+    "LICENSE",
+    "README.md",
+    "kiln-draft/kiln-draft.js",
+    "glaze-load/glaze-load.js",
+    "tile-turn/tile-turn.js",
+    "slip-reserve/slip-reserve.js",
+    "kiln-course/kiln-course.js",
+    "cobalt-wash/cobalt-wash.js",
+    "caliper-span/caliper-span.js",
+    "quench-bath/quench-bath.js"
+  ],
+  "scripts": {
+    "test": "node --test tests/contracts.test.mjs",
+    "build": "node tools/build.mjs",
+    "test:packages": "node tools/verify-packages.mjs",
+    "test:browser": "node tools/browser-test.mjs"
+  },
+  "devDependencies": {
+    "playwright": "1.62.1"
+  }
+}
