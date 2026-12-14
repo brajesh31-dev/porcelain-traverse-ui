@@ -1,0 +1,29 @@
+{
+  "name": "@brajesh31-dev/porcelain-traverse-ui-glaze-load",
+  "version": "1.0.0",
+  "description": "Advance or reverse a brush in five passes; a coated area remains behind each leading stroke.",
+  "type": "module",
+  "author": "Brajesh Kumar",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/brajesh31-dev/porcelain-traverse-ui.git",
+    "directory": "glaze-load"
+  },
+  "homepage": "https://brajesh31-dev.github.io/porcelain-traverse-ui/glaze-load/",
+  "exports": {
+    ".": "./glaze-load.js"
+  },
+  "engines": {
+    "node": ">=22"
+  },
+  "sideEffects": true,
+  "publishConfig": {
+    "access": "public"
+  },
+  "files": [
+    "glaze-load.js",
+    "LICENSE",
+    "README.md"
+  ]
+}
