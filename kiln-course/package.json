@@ -1,0 +1,29 @@
+{
+  "name": "@brajesh31-dev/porcelain-traverse-ui-kiln-course",
+  "version": "1.0.0",
+  "description": "Select firing shelves independently; porcelain stacks engage and their neighboring witness indicators light.",
+  "type": "module",
+  "author": "Brajesh Kumar",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/brajesh31-dev/porcelain-traverse-ui.git",
+    "directory": "kiln-course"
+  },
+  "homepage": "https://brajesh31-dev.github.io/porcelain-traverse-ui/kiln-course/",
+  "exports": {
+    ".": "./kiln-course.js"
+  },
+  "engines": {
+    "node": ">=22"
+  },
+  "sideEffects": true,
+  "publishConfig": {
+    "access": "public"
+  },
+  "files": [
+    "kiln-course.js",
+    "LICENSE",
+    "README.md"
+  ]
+}
