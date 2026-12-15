@@ -1,0 +1,632 @@
+List,Row,Requested item,Disposition,Evidence path,Rationale
+Master,1,README.md,Improve,README.md,This project-specific file provides the relevant function without a duplicate.
+Master,2,LICENSE,Keep,LICENSE,This project-specific file provides the relevant function without a duplicate.
+Master,3,SECURITY.md,Keep,SECURITY.md,This project-specific file provides the relevant function without a duplicate.
+Master,4,CONTRIBUTING.md,Improve,CONTRIBUTING.md,This project-specific file provides the relevant function without a duplicate.
+Master,5,CODE_OF_CONDUCT.md,Add,CODE_OF_CONDUCT.md,This project-specific file provides the relevant function without a duplicate.
+Master,6,CHANGELOG.md,Keep,CHANGELOG.md,This project-specific file provides the relevant function without a duplicate.
+Master,7,SUPPORT.md,Add,SUPPORT.md,This project-specific file provides the relevant function without a duplicate.
+Master,8,ROADMAP.md,Not applicable,,No distinct maintained role in this static eight-control ceramics studio; avoid filler or claims of unsupported tooling.
+Master,9,AUTHORS.md,Not applicable,,Keep the existing author and MIT terms and referenced context; do not add a redundant file or invent a license claim.
+Master,10,CONTRIBUTORS.md,Not applicable,,No distinct maintained role in this static eight-control ceramics studio; avoid filler or claims of unsupported tooling.
+Master,11,MAINTAINERS.md,Not applicable,,Keep the existing author and MIT terms and referenced context; do not add a redundant file or invent a license claim.
+Master,12,GOVERNANCE.md,Not applicable,,Keep the existing author and MIT terms and referenced context; do not add a redundant file or invent a license claim.
+Master,13,CREDITS.md,Not applicable,,Keep the existing author and MIT terms and referenced context; do not add a redundant file or invent a license claim.
+Master,14,NOTICE,Not applicable,,No distinct maintained role in this static eight-control ceramics studio; avoid filler or claims of unsupported tooling.
+Master,15,THIRD_PARTY_NOTICES.md,Not applicable,,Keep the existing author and MIT terms and referenced context; do not add a redundant file or invent a license claim.
+Master,16,CITATION.cff,Not applicable,,No distinct maintained role in this static eight-control ceramics studio; avoid filler or claims of unsupported tooling.
+Master,17,ACCESSIBILITY.md,Keep,ACCESSIBILITY.md,This project-specific file provides the relevant function without a duplicate.
+Master,18,PRIVACY.md,Not applicable,,No distinct maintained role in this static eight-control ceramics studio; avoid filler or claims of unsupported tooling.
+Master,19,DISCLAIMER.md,Not applicable,,No distinct maintained role in this static eight-control ceramics studio; avoid filler or claims of unsupported tooling.
+Master,20,COMPATIBILITY.md,Not applicable,,No distinct maintained role in this static eight-control ceramics studio; avoid filler or claims of unsupported tooling.
+Master,21,VERSION,Keep,package.json,This project-specific file provides the relevant function without a duplicate.
+Master,22,INSTALL.md,Improve,README.md,This project-specific file provides the relevant function without a duplicate.
+Master,23,QUICKSTART.md,Improve,README.md,This project-specific file provides the relevant function without a duplicate.
+Master,24,.gitignore,Keep,.gitignore,This project-specific file provides the relevant function without a duplicate.
+Master,25,.gitattributes,Not applicable,,No distinct maintained role in this static eight-control ceramics studio; avoid filler or claims of unsupported tooling.
+Master,26,.editorconfig,Not applicable,,No distinct maintained role in this static eight-control ceramics studio; avoid filler or claims of unsupported tooling.
+Master,27,.env.example,Not applicable,,"This static simulated ceramics studio has no backend, persistent user data, physical kiln integration, or infrastructure credentials."
+Master,28,.env.test.example,Not applicable,,"This static simulated ceramics studio has no backend, persistent user data, physical kiln integration, or infrastructure credentials."
+Master,29,.prettierrc.json,Not applicable,,No distinct maintained role in this static eight-control ceramics studio; avoid filler or claims of unsupported tooling.
+Master,30,.prettierignore,Not applicable,,No distinct maintained role in this static eight-control ceramics studio; avoid filler or claims of unsupported tooling.
+Master,31,eslint.config.js,Not applicable,,"Do not add an unadopted build, formatter or coverage system; package contracts and real Chromium tests cover maintained behavior."
+Master,32,tsconfig.json,Not applicable,,"Do not add an unadopted build, formatter or coverage system; package contracts and real Chromium tests cover maintained behavior."
+Master,33,tsconfig.build.json,Not applicable,,"Do not add an unadopted build, formatter or coverage system; package contracts and real Chromium tests cover maintained behavior."
+Master,34,jsconfig.json,Not applicable,,No distinct maintained role in this static eight-control ceramics studio; avoid filler or claims of unsupported tooling.
+Master,35,.markdownlint.json,Not applicable,,"Do not add an unadopted build, formatter or coverage system; package contracts and real Chromium tests cover maintained behavior."
+Master,36,.yamllint.yml,Not applicable,,"Do not add an unadopted build, formatter or coverage system; package contracts and real Chromium tests cover maintained behavior."
+Master,37,.stylelintrc.json,Not applicable,,"Do not add an unadopted build, formatter or coverage system; package contracts and real Chromium tests cover maintained behavior."
+Master,38,commitlint.config.js,Not applicable,,"Do not add an unadopted build, formatter or coverage system; package contracts and real Chromium tests cover maintained behavior."
+Master,39,.lintstagedrc.json,Not applicable,,"Do not add an unadopted build, formatter or coverage system; package contracts and real Chromium tests cover maintained behavior."
+Master,40,.npmrc,Not applicable,,No distinct maintained role in this static eight-control ceramics studio; avoid filler or claims of unsupported tooling.
+Master,41,.npmignore,Not applicable,,No distinct maintained role in this static eight-control ceramics studio; avoid filler or claims of unsupported tooling.
+Master,42,.nvmrc,Not applicable,,No distinct maintained role in this static eight-control ceramics studio; avoid filler or claims of unsupported tooling.
+Master,43,.node-version,Not applicable,,No distinct maintained role in this static eight-control ceramics studio; avoid filler or claims of unsupported tooling.
+Master,44,.python-version,Not applicable,,"The procedural Canvas studio is an illustrative interface, not a materials experiment, learning model or dataset."
+Master,45,.dockerignore,Not applicable,,"This static simulated ceramics studio has no backend, persistent user data, physical kiln integration, or infrastructure credentials."
+Master,46,.mailmap,Not applicable,,No distinct maintained role in this static eight-control ceramics studio; avoid filler or claims of unsupported tooling.
+Master,47,.pre-commit-config.yaml,Not applicable,,No distinct maintained role in this static eight-control ceramics studio; avoid filler or claims of unsupported tooling.
+Master,48,.vscode/settings.json,Not applicable,,No distinct maintained role in this static eight-control ceramics studio; avoid filler or claims of unsupported tooling.
+Master,49,.vscode/extensions.json,Not applicable,,No distinct maintained role in this static eight-control ceramics studio; avoid filler or claims of unsupported tooling.
+Master,50,.vscode/launch.json,Not applicable,,No distinct maintained role in this static eight-control ceramics studio; avoid filler or claims of unsupported tooling.
+Master,51,.vscode/tasks.json,Not applicable,,No distinct maintained role in this static eight-control ceramics studio; avoid filler or claims of unsupported tooling.
+Master,52,.github/CODEOWNERS,Not applicable,,The new studio form and existing private reporting are the appropriate surfaces; do not add a duplicate triage path.
+Master,53,.github/FUNDING.yml,Not applicable,,No distinct maintained role in this static eight-control ceramics studio; avoid filler or claims of unsupported tooling.
+Master,54,.github/dependabot.yml,Keep,.github/dependabot.yml,This project-specific file provides the relevant function without a duplicate.
+Master,55,.github/renovate.json,Not applicable,,"Do not add an unadopted build, formatter or coverage system; package contracts and real Chromium tests cover maintained behavior."
+Master,56,.github/PULL_REQUEST_TEMPLATE.md,Not applicable,,No distinct maintained role in this static eight-control ceramics studio; avoid filler or claims of unsupported tooling.
+Master,57,.github/ISSUE_TEMPLATE/config.yml,Not applicable,,The new studio form and existing private reporting are the appropriate surfaces; do not add a duplicate triage path.
+Master,58,.github/ISSUE_TEMPLATE/bug_report.yml,Add,.github/ISSUE_TEMPLATE/studio.yml,This project-specific file provides the relevant function without a duplicate.
+Master,59,.github/ISSUE_TEMPLATE/feature_request.yml,Not applicable,,The new studio form and existing private reporting are the appropriate surfaces; do not add a duplicate triage path.
+Master,60,.github/ISSUE_TEMPLATE/documentation.yml,Not applicable,,The new studio form and existing private reporting are the appropriate surfaces; do not add a duplicate triage path.
+Master,61,.github/ISSUE_TEMPLATE/performance.yml,Not applicable,,The new studio form and existing private reporting are the appropriate surfaces; do not add a duplicate triage path.
+Master,62,.github/ISSUE_TEMPLATE/accessibility.yml,Add,.github/ISSUE_TEMPLATE/studio.yml,This project-specific file provides the relevant function without a duplicate.
+Master,63,.github/ISSUE_TEMPLATE/question.yml,Not applicable,,The new studio form and existing private reporting are the appropriate surfaces; do not add a duplicate triage path.
+Master,64,.github/ISSUE_TEMPLATE/enhancement.yml,Not applicable,,The new studio form and existing private reporting are the appropriate surfaces; do not add a duplicate triage path.
+Master,65,.github/labeler.yml,Not applicable,,No distinct maintained role in this static eight-control ceramics studio; avoid filler or claims of unsupported tooling.
+Master,66,.github/release.yml,Not applicable,,No distinct maintained role in this static eight-control ceramics studio; avoid filler or claims of unsupported tooling.
+Master,67,.github/labels.yml,Not applicable,,The new studio form and existing private reporting are the appropriate surfaces; do not add a duplicate triage path.
+Master,68,.github/copilot-instructions.md,Not applicable,,No distinct maintained role in this static eight-control ceramics studio; avoid filler or claims of unsupported tooling.
+Master,69,.github/DISCUSSION_TEMPLATE/ideas.yml,Not applicable,,The new studio form and existing private reporting are the appropriate surfaces; do not add a duplicate triage path.
+Master,70,.github/DISCUSSION_TEMPLATE/q-and-a.yml,Not applicable,,The new studio form and existing private reporting are the appropriate surfaces; do not add a duplicate triage path.
+Master,71,docs/README.md,Keep,docs/README.md,This project-specific file provides the relevant function without a duplicate.
+Master,72,docs/OVERVIEW.md,Improve,README.md,This project-specific file provides the relevant function without a duplicate.
+Master,73,docs/FEATURES.md,Improve,README.md,This project-specific file provides the relevant function without a duplicate.
+Master,74,docs/GETTING_STARTED.md,Improve,README.md,This project-specific file provides the relevant function without a duplicate.
+Master,75,docs/INSTALLATION.md,Improve,README.md,This project-specific file provides the relevant function without a duplicate.
+Master,76,docs/QUICK_START.md,Not applicable,,No distinct maintained role in this static eight-control ceramics studio; avoid filler or claims of unsupported tooling.
+Master,77,docs/USAGE.md,Keep,docs/API.md,This project-specific file provides the relevant function without a duplicate.
+Master,78,docs/CONFIGURATION.md,Not applicable,,No distinct maintained role in this static eight-control ceramics studio; avoid filler or claims of unsupported tooling.
+Master,79,docs/REQUIREMENTS.md,Improve,CONTRIBUTING.md,This project-specific file provides the relevant function without a duplicate.
+Master,80,docs/FAQ.md,Not applicable,,No distinct maintained role in this static eight-control ceramics studio; avoid filler or claims of unsupported tooling.
+Master,81,docs/TROUBLESHOOTING.md,Add,SUPPORT.md,This project-specific file provides the relevant function without a duplicate.
+Master,82,docs/GLOSSARY.md,Not applicable,,No distinct maintained role in this static eight-control ceramics studio; avoid filler or claims of unsupported tooling.
+Master,83,docs/LIMITATIONS.md,Add,docs/ARCHITECTURE.md,This project-specific file provides the relevant function without a duplicate.
+Master,84,docs/KNOWN_ISSUES.md,Not applicable,,No distinct maintained role in this static eight-control ceramics studio; avoid filler or claims of unsupported tooling.
+Master,85,docs/COMPATIBILITY.md,Keep,ACCESSIBILITY.md,This project-specific file provides the relevant function without a duplicate.
+Master,86,docs/architecture/ARCHITECTURE.md,Add,docs/ARCHITECTURE.md,This project-specific file provides the relevant function without a duplicate.
+Master,87,docs/architecture/SYSTEM_DESIGN.md,Add,docs/ARCHITECTURE.md,This project-specific file provides the relevant function without a duplicate.
+Master,88,docs/architecture/PROJECT_STRUCTURE.md,Add,docs/ARCHITECTURE.md,This project-specific file provides the relevant function without a duplicate.
+Master,89,docs/architecture/DATA_FLOW.md,Add,docs/ARCHITECTURE.md,This project-specific file provides the relevant function without a duplicate.
+Master,90,docs/architecture/COMPONENT_DIAGRAM.md,Add,docs/ARCHITECTURE.md,This project-specific file provides the relevant function without a duplicate.
+Master,91,docs/architecture/SEQUENCE_DIAGRAMS.md,Add,docs/ARCHITECTURE.md,This project-specific file provides the relevant function without a duplicate.
+Master,92,docs/architecture/DESIGN_PATTERNS.md,Not applicable,,No distinct maintained role in this static eight-control ceramics studio; avoid filler or claims of unsupported tooling.
+Master,93,docs/architecture/TECHNOLOGY_STACK.md,Add,docs/ARCHITECTURE.md,This project-specific file provides the relevant function without a duplicate.
+Master,94,docs/architecture/DEPENDENCIES.md,Add,docs/ARCHITECTURE.md,This project-specific file provides the relevant function without a duplicate.
+Master,95,docs/architecture/DATABASE_SCHEMA.md,Not applicable,,"This static simulated ceramics studio has no backend, persistent user data, physical kiln integration, or infrastructure credentials."
+Master,96,docs/architecture/STATE_MANAGEMENT.md,Add,docs/ARCHITECTURE.md,This project-specific file provides the relevant function without a duplicate.
+Master,97,docs/architecture/INTEGRATIONS.md,Not applicable,,No distinct maintained role in this static eight-control ceramics studio; avoid filler or claims of unsupported tooling.
+Master,98,docs/architecture/SCALABILITY.md,Not applicable,,No distinct maintained role in this static eight-control ceramics studio; avoid filler or claims of unsupported tooling.
+Master,99,docs/architecture/TRADE_OFFS.md,Not applicable,,No distinct maintained role in this static eight-control ceramics studio; avoid filler or claims of unsupported tooling.
+Master,100,docs/adr/README.md,Not applicable,,No distinct maintained role in this static eight-control ceramics studio; avoid filler or claims of unsupported tooling.
+Master,101,docs/adr/0001-initial-architecture.md,Not applicable,,No distinct maintained role in this static eight-control ceramics studio; avoid filler or claims of unsupported tooling.
+Master,102,docs/adr/template.md,Not applicable,,No distinct maintained role in this static eight-control ceramics studio; avoid filler or claims of unsupported tooling.
+Master,103,docs/development/DEVELOPMENT.md,Improve,CONTRIBUTING.md,This project-specific file provides the relevant function without a duplicate.
+Master,104,docs/development/LOCAL_SETUP.md,Improve,CONTRIBUTING.md,This project-specific file provides the relevant function without a duplicate.
+Master,105,docs/development/CODING_STANDARDS.md,Not applicable,,No distinct maintained role in this static eight-control ceramics studio; avoid filler or claims of unsupported tooling.
+Master,106,docs/development/STYLE_GUIDE.md,Not applicable,,No distinct maintained role in this static eight-control ceramics studio; avoid filler or claims of unsupported tooling.
+Master,107,docs/development/BRANCHING_STRATEGY.md,Not applicable,,No distinct maintained role in this static eight-control ceramics studio; avoid filler or claims of unsupported tooling.
+Master,108,docs/development/COMMIT_CONVENTIONS.md,Improve,CONTRIBUTING.md,This project-specific file provides the relevant function without a duplicate.
+Master,109,docs/development/BUILD_PROCESS.md,Improve,tools/build.mjs,This project-specific file provides the relevant function without a duplicate.
+Master,110,docs/development/DEBUGGING.md,Not applicable,,No distinct maintained role in this static eight-control ceramics studio; avoid filler or claims of unsupported tooling.
+Master,111,docs/development/ENVIRONMENT_VARIABLES.md,Not applicable,,No distinct maintained role in this static eight-control ceramics studio; avoid filler or claims of unsupported tooling.
+Master,112,docs/development/DEPENDENCY_MANAGEMENT.md,Not applicable,,No distinct maintained role in this static eight-control ceramics studio; avoid filler or claims of unsupported tooling.
+Master,113,docs/development/CODE_REVIEW.md,Improve,CONTRIBUTING.md,This project-specific file provides the relevant function without a duplicate.
+Master,114,docs/development/WORKFLOWS.md,Not applicable,,No distinct maintained role in this static eight-control ceramics studio; avoid filler or claims of unsupported tooling.
+Master,115,docs/development/AUTOMATION.md,Not applicable,,No distinct maintained role in this static eight-control ceramics studio; avoid filler or claims of unsupported tooling.
+Master,116,docs/development/MAINTENANCE.md,Not applicable,,No distinct maintained role in this static eight-control ceramics studio; avoid filler or claims of unsupported tooling.
+Master,117,docs/development/EXTENDING_THE_PROJECT.md,Not applicable,,No distinct maintained role in this static eight-control ceramics studio; avoid filler or claims of unsupported tooling.
+Master,118,docs/api/README.md,Keep,docs/API.md,This project-specific file provides the relevant function without a duplicate.
+Master,119,docs/api/API_REFERENCE.md,Keep,docs/API.md,This project-specific file provides the relevant function without a duplicate.
+Master,120,docs/api/ENDPOINTS.md,Not applicable,,"This static simulated ceramics studio has no backend, persistent user data, physical kiln integration, or infrastructure credentials."
+Master,121,docs/api/AUTHENTICATION.md,Not applicable,,"This static simulated ceramics studio has no backend, persistent user data, physical kiln integration, or infrastructure credentials."
+Master,122,docs/api/AUTHORIZATION.md,Not applicable,,Keep the existing author and MIT terms and referenced context; do not add a redundant file or invent a license claim.
+Master,123,docs/api/ERROR_CODES.md,Not applicable,,No distinct maintained role in this static eight-control ceramics studio; avoid filler or claims of unsupported tooling.
+Master,124,docs/api/RATE_LIMITS.md,Not applicable,,No distinct maintained role in this static eight-control ceramics studio; avoid filler or claims of unsupported tooling.
+Master,125,docs/api/REQUEST_EXAMPLES.md,Not applicable,,No distinct maintained role in this static eight-control ceramics studio; avoid filler or claims of unsupported tooling.
+Master,126,docs/api/RESPONSE_EXAMPLES.md,Not applicable,,No distinct maintained role in this static eight-control ceramics studio; avoid filler or claims of unsupported tooling.
+Master,127,docs/api/WEBHOOKS.md,Not applicable,,No distinct maintained role in this static eight-control ceramics studio; avoid filler or claims of unsupported tooling.
+Master,128,docs/api/VERSIONING.md,Not applicable,,No distinct maintained role in this static eight-control ceramics studio; avoid filler or claims of unsupported tooling.
+Master,129,docs/api/SDK.md,Not applicable,,No distinct maintained role in this static eight-control ceramics studio; avoid filler or claims of unsupported tooling.
+Master,130,docs/api/openapi.yaml,Not applicable,,"This static simulated ceramics studio has no backend, persistent user data, physical kiln integration, or infrastructure credentials."
+Master,131,docs/design/DESIGN_SYSTEM.md,Not applicable,,No distinct maintained role in this static eight-control ceramics studio; avoid filler or claims of unsupported tooling.
+Master,132,docs/design/COMPONENTS.md,Not applicable,,No distinct maintained role in this static eight-control ceramics studio; avoid filler or claims of unsupported tooling.
+Master,133,docs/design/DESIGN_TOKENS.md,Not applicable,,No distinct maintained role in this static eight-control ceramics studio; avoid filler or claims of unsupported tooling.
+Master,134,docs/design/COLOR_PALETTE.md,Not applicable,,No distinct maintained role in this static eight-control ceramics studio; avoid filler or claims of unsupported tooling.
+Master,135,docs/design/TYPOGRAPHY.md,Not applicable,,No distinct maintained role in this static eight-control ceramics studio; avoid filler or claims of unsupported tooling.
+Master,136,docs/design/SPACING.md,Not applicable,,No distinct maintained role in this static eight-control ceramics studio; avoid filler or claims of unsupported tooling.
+Master,137,docs/design/ANIMATIONS.md,Not applicable,,No distinct maintained role in this static eight-control ceramics studio; avoid filler or claims of unsupported tooling.
+Master,138,docs/design/THEMING.md,Not applicable,,No distinct maintained role in this static eight-control ceramics studio; avoid filler or claims of unsupported tooling.
+Master,139,docs/design/RESPONSIVE_DESIGN.md,Not applicable,,No distinct maintained role in this static eight-control ceramics studio; avoid filler or claims of unsupported tooling.
+Master,140,docs/design/ACCESSIBILITY.md,Not applicable,,No distinct maintained role in this static eight-control ceramics studio; avoid filler or claims of unsupported tooling.
+Master,141,docs/design/KEYBOARD_NAVIGATION.md,Not applicable,,No distinct maintained role in this static eight-control ceramics studio; avoid filler or claims of unsupported tooling.
+Master,142,docs/design/BROWSER_SUPPORT.md,Not applicable,,No distinct maintained role in this static eight-control ceramics studio; avoid filler or claims of unsupported tooling.
+Master,143,docs/design/ICONOGRAPHY.md,Not applicable,,No distinct maintained role in this static eight-control ceramics studio; avoid filler or claims of unsupported tooling.
+Master,144,docs/design/BRAND_GUIDELINES.md,Not applicable,,No distinct maintained role in this static eight-control ceramics studio; avoid filler or claims of unsupported tooling.
+Master,145,docs/design/COMPONENT_USAGE.md,Not applicable,,No distinct maintained role in this static eight-control ceramics studio; avoid filler or claims of unsupported tooling.
+Master,146,docs/design/CUSTOMIZATION.md,Not applicable,,No distinct maintained role in this static eight-control ceramics studio; avoid filler or claims of unsupported tooling.
+Master,147,docs/design/USER_EXPERIENCE.md,Not applicable,,No distinct maintained role in this static eight-control ceramics studio; avoid filler or claims of unsupported tooling.
+Master,148,docs/security/SECURITY_ARCHITECTURE.md,Not applicable,,No distinct maintained role in this static eight-control ceramics studio; avoid filler or claims of unsupported tooling.
+Master,149,docs/security/THREAT_MODEL.md,Not applicable,,"The procedural Canvas studio is an illustrative interface, not a materials experiment, learning model or dataset."
+Master,150,docs/security/VULNERABILITY_REPORTING.md,Keep,SECURITY.md,This project-specific file provides the relevant function without a duplicate.
+Master,151,docs/security/SECURITY_CHECKLIST.md,Not applicable,,No distinct maintained role in this static eight-control ceramics studio; avoid filler or claims of unsupported tooling.
+Master,152,docs/security/SECURITY_HARDENING.md,Not applicable,,No distinct maintained role in this static eight-control ceramics studio; avoid filler or claims of unsupported tooling.
+Master,153,docs/security/SECRET_MANAGEMENT.md,Not applicable,,No distinct maintained role in this static eight-control ceramics studio; avoid filler or claims of unsupported tooling.
+Master,154,docs/security/DATA_PROTECTION.md,Not applicable,,No distinct maintained role in this static eight-control ceramics studio; avoid filler or claims of unsupported tooling.
+Master,155,docs/security/INCIDENT_RESPONSE.md,Not applicable,,No distinct maintained role in this static eight-control ceramics studio; avoid filler or claims of unsupported tooling.
+Master,156,docs/security/SECURITY_TESTING.md,Not applicable,,No distinct maintained role in this static eight-control ceramics studio; avoid filler or claims of unsupported tooling.
+Master,157,docs/security/DEPENDENCY_SECURITY.md,Not applicable,,No distinct maintained role in this static eight-control ceramics studio; avoid filler or claims of unsupported tooling.
+Master,158,docs/security/SUPPLY_CHAIN_SECURITY.md,Not applicable,,No distinct maintained role in this static eight-control ceramics studio; avoid filler or claims of unsupported tooling.
+Master,159,docs/security/PERMISSIONS.md,Not applicable,,No distinct maintained role in this static eight-control ceramics studio; avoid filler or claims of unsupported tooling.
+Master,160,docs/security/SECURITY_ADVISORIES.md,Not applicable,,No distinct maintained role in this static eight-control ceramics studio; avoid filler or claims of unsupported tooling.
+Master,161,docs/legal/LICENSE_POLICY.md,Not applicable,,Keep the existing author and MIT terms and referenced context; do not add a redundant file or invent a license claim.
+Master,162,docs/legal/COMPLIANCE.md,Not applicable,,No distinct maintained role in this static eight-control ceramics studio; avoid filler or claims of unsupported tooling.
+Master,163,.github/codeql/codeql-config.yml,Not applicable,,No distinct maintained role in this static eight-control ceramics studio; avoid filler or claims of unsupported tooling.
+Master,164,.gitleaks.toml,Not applicable,,No distinct maintained role in this static eight-control ceramics studio; avoid filler or claims of unsupported tooling.
+Master,165,.trivyignore,Not applicable,,No distinct maintained role in this static eight-control ceramics studio; avoid filler or claims of unsupported tooling.
+Master,166,.semgrep.yml,Not applicable,,No distinct maintained role in this static eight-control ceramics studio; avoid filler or claims of unsupported tooling.
+Master,167,.osv-scanner.toml,Not applicable,,No distinct maintained role in this static eight-control ceramics studio; avoid filler or claims of unsupported tooling.
+Master,168,sbom.spdx.json,Not applicable,,No distinct maintained role in this static eight-control ceramics studio; avoid filler or claims of unsupported tooling.
+Master,169,sbom.cyclonedx.json,Not applicable,,No distinct maintained role in this static eight-control ceramics studio; avoid filler or claims of unsupported tooling.
+Master,170,public/.well-known/security.txt,Not applicable,,No distinct maintained role in this static eight-control ceramics studio; avoid filler or claims of unsupported tooling.
+Master,171,tests/unit/,Keep,tests/contracts.test.mjs,This project-specific file provides the relevant function without a duplicate.
+Master,172,tests/integration/,Not applicable,,No distinct maintained role in this static eight-control ceramics studio; avoid filler or claims of unsupported tooling.
+Master,173,tests/e2e/,Keep,tools/browser-test.mjs,This project-specific file provides the relevant function without a duplicate.
+Master,174,tests/component/,Not applicable,,No distinct maintained role in this static eight-control ceramics studio; avoid filler or claims of unsupported tooling.
+Master,175,tests/api/,Not applicable,,No distinct maintained role in this static eight-control ceramics studio; avoid filler or claims of unsupported tooling.
+Master,176,tests/security/,Not applicable,,No distinct maintained role in this static eight-control ceramics studio; avoid filler or claims of unsupported tooling.
+Master,177,tests/performance/,Not applicable,,No distinct maintained role in this static eight-control ceramics studio; avoid filler or claims of unsupported tooling.
+Master,178,tests/accessibility/,Not applicable,,No distinct maintained role in this static eight-control ceramics studio; avoid filler or claims of unsupported tooling.
+Master,179,tests/visual/,Not applicable,,No distinct maintained role in this static eight-control ceramics studio; avoid filler or claims of unsupported tooling.
+Master,180,tests/regression/,Not applicable,,No distinct maintained role in this static eight-control ceramics studio; avoid filler or claims of unsupported tooling.
+Master,181,tests/smoke/,Not applicable,,No distinct maintained role in this static eight-control ceramics studio; avoid filler or claims of unsupported tooling.
+Master,182,tests/sanity/,Not applicable,,No distinct maintained role in this static eight-control ceramics studio; avoid filler or claims of unsupported tooling.
+Master,183,tests/compatibility/,Not applicable,,No distinct maintained role in this static eight-control ceramics studio; avoid filler or claims of unsupported tooling.
+Master,184,tests/responsive/,Not applicable,,No distinct maintained role in this static eight-control ceramics studio; avoid filler or claims of unsupported tooling.
+Master,185,tests/load/,Not applicable,,No distinct maintained role in this static eight-control ceramics studio; avoid filler or claims of unsupported tooling.
+Master,186,tests/stress/,Not applicable,,No distinct maintained role in this static eight-control ceramics studio; avoid filler or claims of unsupported tooling.
+Master,187,tests/contract/,Not applicable,,No distinct maintained role in this static eight-control ceramics studio; avoid filler or claims of unsupported tooling.
+Master,188,tests/property/,Not applicable,,No distinct maintained role in this static eight-control ceramics studio; avoid filler or claims of unsupported tooling.
+Master,189,tests/mutation/,Not applicable,,No distinct maintained role in this static eight-control ceramics studio; avoid filler or claims of unsupported tooling.
+Master,190,tests/fuzz/,Not applicable,,No distinct maintained role in this static eight-control ceramics studio; avoid filler or claims of unsupported tooling.
+Master,191,tests/snapshot/,Not applicable,,No distinct maintained role in this static eight-control ceramics studio; avoid filler or claims of unsupported tooling.
+Master,192,tests/fixtures/,Not applicable,,No distinct maintained role in this static eight-control ceramics studio; avoid filler or claims of unsupported tooling.
+Master,193,tests/mocks/,Not applicable,,No distinct maintained role in this static eight-control ceramics studio; avoid filler or claims of unsupported tooling.
+Master,194,tests/helpers/,Not applicable,,No distinct maintained role in this static eight-control ceramics studio; avoid filler or claims of unsupported tooling.
+Master,195,tests/benchmarks/,Not applicable,,No distinct maintained role in this static eight-control ceramics studio; avoid filler or claims of unsupported tooling.
+Master,196,tests/installation/,Not applicable,,No distinct maintained role in this static eight-control ceramics studio; avoid filler or claims of unsupported tooling.
+Master,197,tests/package/,Not applicable,,No distinct maintained role in this static eight-control ceramics studio; avoid filler or claims of unsupported tooling.
+Master,198,tests/deployment/,Not applicable,,No distinct maintained role in this static eight-control ceramics studio; avoid filler or claims of unsupported tooling.
+Master,199,tests/README.md,Not applicable,,No distinct maintained role in this static eight-control ceramics studio; avoid filler or claims of unsupported tooling.
+Master,200,tests/setup.ts,Not applicable,,No distinct maintained role in this static eight-control ceramics studio; avoid filler or claims of unsupported tooling.
+Master,201,tests/global-setup.ts,Not applicable,,No distinct maintained role in this static eight-control ceramics studio; avoid filler or claims of unsupported tooling.
+Master,202,tests/global-teardown.ts,Not applicable,,No distinct maintained role in this static eight-control ceramics studio; avoid filler or claims of unsupported tooling.
+Master,203,vitest.config.ts,Not applicable,,"Do not add an unadopted build, formatter or coverage system; package contracts and real Chromium tests cover maintained behavior."
+Master,204,jest.config.js,Not applicable,,No distinct maintained role in this static eight-control ceramics studio; avoid filler or claims of unsupported tooling.
+Master,205,playwright.config.ts,Not applicable,,No distinct maintained role in this static eight-control ceramics studio; avoid filler or claims of unsupported tooling.
+Master,206,cypress.config.ts,Not applicable,,No distinct maintained role in this static eight-control ceramics studio; avoid filler or claims of unsupported tooling.
+Master,207,pytest.ini,Not applicable,,No distinct maintained role in this static eight-control ceramics studio; avoid filler or claims of unsupported tooling.
+Master,208,tox.ini,Not applicable,,No distinct maintained role in this static eight-control ceramics studio; avoid filler or claims of unsupported tooling.
+Master,209,.coveragerc,Not applicable,,"Do not add an unadopted build, formatter or coverage system; package contracts and real Chromium tests cover maintained behavior."
+Master,210,codecov.yml,Not applicable,,No distinct maintained role in this static eight-control ceramics studio; avoid filler or claims of unsupported tooling.
+Master,211,stryker.config.json,Not applicable,,No distinct maintained role in this static eight-control ceramics studio; avoid filler or claims of unsupported tooling.
+Master,212,.lighthouserc.json,Not applicable,,No distinct maintained role in this static eight-control ceramics studio; avoid filler or claims of unsupported tooling.
+Master,213,tests/load/k6.config.js,Not applicable,,No distinct maintained role in this static eight-control ceramics studio; avoid filler or claims of unsupported tooling.
+Master,214,tests/load/artillery.yml,Not applicable,,No distinct maintained role in this static eight-control ceramics studio; avoid filler or claims of unsupported tooling.
+Master,215,sonar-project.properties,Not applicable,,No distinct maintained role in this static eight-control ceramics studio; avoid filler or claims of unsupported tooling.
+Master,216,docs/testing/TESTING.md,Not applicable,,No distinct maintained role in this static eight-control ceramics studio; avoid filler or claims of unsupported tooling.
+Master,217,docs/testing/TEST_STRATEGY.md,Not applicable,,No distinct maintained role in this static eight-control ceramics studio; avoid filler or claims of unsupported tooling.
+Master,218,docs/testing/TEST_PLAN.md,Not applicable,,No distinct maintained role in this static eight-control ceramics studio; avoid filler or claims of unsupported tooling.
+Master,219,docs/testing/TEST_CASES.md,Not applicable,,No distinct maintained role in this static eight-control ceramics studio; avoid filler or claims of unsupported tooling.
+Master,220,docs/testing/TEST_COVERAGE.md,Not applicable,,"Do not add an unadopted build, formatter or coverage system; package contracts and real Chromium tests cover maintained behavior."
+Master,221,docs/testing/QUALITY_ASSURANCE.md,Not applicable,,No distinct maintained role in this static eight-control ceramics studio; avoid filler or claims of unsupported tooling.
+Master,222,docs/testing/BROWSER_TESTING.md,Not applicable,,No distinct maintained role in this static eight-control ceramics studio; avoid filler or claims of unsupported tooling.
+Master,223,docs/testing/PERFORMANCE_TESTING.md,Not applicable,,No distinct maintained role in this static eight-control ceramics studio; avoid filler or claims of unsupported tooling.
+Master,224,docs/testing/ACCESSIBILITY_TESTING.md,Not applicable,,No distinct maintained role in this static eight-control ceramics studio; avoid filler or claims of unsupported tooling.
+Master,225,docs/testing/REGRESSION_TESTING.md,Not applicable,,No distinct maintained role in this static eight-control ceramics studio; avoid filler or claims of unsupported tooling.
+Master,226,docs/testing/BENCHMARKS.md,Not applicable,,No distinct maintained role in this static eight-control ceramics studio; avoid filler or claims of unsupported tooling.
+Master,227,docs/testing/ACCEPTANCE_CRITERIA.md,Not applicable,,No distinct maintained role in this static eight-control ceramics studio; avoid filler or claims of unsupported tooling.
+Master,228,docs/testing/VERIFICATION.md,Not applicable,,No distinct maintained role in this static eight-control ceramics studio; avoid filler or claims of unsupported tooling.
+Master,229,ci.yml,Keep,.github/workflows/verify.yml,This project-specific file provides the relevant function without a duplicate.
+Master,230,cd.yml,Not applicable,,No distinct maintained role in this static eight-control ceramics studio; avoid filler or claims of unsupported tooling.
+Master,231,build.yml,Not applicable,,No distinct maintained role in this static eight-control ceramics studio; avoid filler or claims of unsupported tooling.
+Master,232,lint.yml,Not applicable,,"Do not add an unadopted build, formatter or coverage system; package contracts and real Chromium tests cover maintained behavior."
+Master,233,format.yml,Not applicable,,"Do not add an unadopted build, formatter or coverage system; package contracts and real Chromium tests cover maintained behavior."
+Master,234,typecheck.yml,Not applicable,,No distinct maintained role in this static eight-control ceramics studio; avoid filler or claims of unsupported tooling.
+Master,235,unit-tests.yml,Not applicable,,No distinct maintained role in this static eight-control ceramics studio; avoid filler or claims of unsupported tooling.
+Master,236,integration-tests.yml,Not applicable,,No distinct maintained role in this static eight-control ceramics studio; avoid filler or claims of unsupported tooling.
+Master,237,e2e-tests.yml,Not applicable,,No distinct maintained role in this static eight-control ceramics studio; avoid filler or claims of unsupported tooling.
+Master,238,browser-tests.yml,Not applicable,,No distinct maintained role in this static eight-control ceramics studio; avoid filler or claims of unsupported tooling.
+Master,239,coverage.yml,Not applicable,,"Do not add an unadopted build, formatter or coverage system; package contracts and real Chromium tests cover maintained behavior."
+Master,240,accessibility.yml,Not applicable,,No distinct maintained role in this static eight-control ceramics studio; avoid filler or claims of unsupported tooling.
+Master,241,visual-regression.yml,Not applicable,,No distinct maintained role in this static eight-control ceramics studio; avoid filler or claims of unsupported tooling.
+Master,242,performance.yml,Not applicable,,No distinct maintained role in this static eight-control ceramics studio; avoid filler or claims of unsupported tooling.
+Master,243,lighthouse.yml,Not applicable,,No distinct maintained role in this static eight-control ceramics studio; avoid filler or claims of unsupported tooling.
+Master,244,benchmark.yml,Not applicable,,No distinct maintained role in this static eight-control ceramics studio; avoid filler or claims of unsupported tooling.
+Master,245,codeql.yml,Not applicable,,No distinct maintained role in this static eight-control ceramics studio; avoid filler or claims of unsupported tooling.
+Master,246,security.yml,Not applicable,,No distinct maintained role in this static eight-control ceramics studio; avoid filler or claims of unsupported tooling.
+Master,247,dependency-review.yml,Not applicable,,No distinct maintained role in this static eight-control ceramics studio; avoid filler or claims of unsupported tooling.
+Master,248,secret-scanning.yml,Add,.github/workflows/content-security.yml,This project-specific file provides the relevant function without a duplicate.
+Master,249,vulnerability-scan.yml,Not applicable,,No distinct maintained role in this static eight-control ceramics studio; avoid filler or claims of unsupported tooling.
+Master,250,license-check.yml,Not applicable,,Keep the existing author and MIT terms and referenced context; do not add a redundant file or invent a license claim.
+Master,251,sbom.yml,Not applicable,,No distinct maintained role in this static eight-control ceramics studio; avoid filler or claims of unsupported tooling.
+Master,252,release.yml,Not applicable,,No distinct maintained role in this static eight-control ceramics studio; avoid filler or claims of unsupported tooling.
+Master,253,release-drafter.yml,Not applicable,,No distinct maintained role in this static eight-control ceramics studio; avoid filler or claims of unsupported tooling.
+Master,254,publish-npm.yml,Not applicable,,No distinct maintained role in this static eight-control ceramics studio; avoid filler or claims of unsupported tooling.
+Master,255,publish-pypi.yml,Not applicable,,No distinct maintained role in this static eight-control ceramics studio; avoid filler or claims of unsupported tooling.
+Master,256,publish-jsr.yml,Not applicable,,No distinct maintained role in this static eight-control ceramics studio; avoid filler or claims of unsupported tooling.
+Master,257,publish-docker.yml,Not applicable,,"This static simulated ceramics studio has no backend, persistent user data, physical kiln integration, or infrastructure credentials."
+Master,258,publish-github-packages.yml,Not applicable,,No distinct maintained role in this static eight-control ceramics studio; avoid filler or claims of unsupported tooling.
+Master,259,deploy-pages.yml,Not applicable,,No distinct maintained role in this static eight-control ceramics studio; avoid filler or claims of unsupported tooling.
+Master,260,deploy-production.yml,Not applicable,,No distinct maintained role in this static eight-control ceramics studio; avoid filler or claims of unsupported tooling.
+Master,261,deploy-preview.yml,Not applicable,,No distinct maintained role in this static eight-control ceramics studio; avoid filler or claims of unsupported tooling.
+Master,262,docs.yml,Not applicable,,No distinct maintained role in this static eight-control ceramics studio; avoid filler or claims of unsupported tooling.
+Master,263,storybook.yml,Not applicable,,"Do not add an unadopted build, formatter or coverage system; package contracts and real Chromium tests cover maintained behavior."
+Master,264,link-check.yml,Not applicable,,No distinct maintained role in this static eight-control ceramics studio; avoid filler or claims of unsupported tooling.
+Master,265,markdown-check.yml,Not applicable,,No distinct maintained role in this static eight-control ceramics studio; avoid filler or claims of unsupported tooling.
+Master,266,spellcheck.yml,Not applicable,,No distinct maintained role in this static eight-control ceramics studio; avoid filler or claims of unsupported tooling.
+Master,267,pr-validation.yml,Not applicable,,No distinct maintained role in this static eight-control ceramics studio; avoid filler or claims of unsupported tooling.
+Master,268,labeler.yml,Not applicable,,No distinct maintained role in this static eight-control ceramics studio; avoid filler or claims of unsupported tooling.
+Master,269,stale.yml,Not applicable,,No distinct maintained role in this static eight-control ceramics studio; avoid filler or claims of unsupported tooling.
+Master,270,auto-merge.yml,Not applicable,,The new studio form and existing private reporting are the appropriate surfaces; do not add a duplicate triage path.
+Master,271,cleanup.yml,Not applicable,,No distinct maintained role in this static eight-control ceramics studio; avoid filler or claims of unsupported tooling.
+Master,272,health-check.yml,Not applicable,,No distinct maintained role in this static eight-control ceramics studio; avoid filler or claims of unsupported tooling.
+Master,273,package-validation.yml,Not applicable,,No distinct maintained role in this static eight-control ceramics studio; avoid filler or claims of unsupported tooling.
+Master,274,cross-platform.yml,Not applicable,,No distinct maintained role in this static eight-control ceramics studio; avoid filler or claims of unsupported tooling.
+Master,275,provenance.yml,Not applicable,,No distinct maintained role in this static eight-control ceramics studio; avoid filler or claims of unsupported tooling.
+Master,276,rollback.yml,Not applicable,,No distinct maintained role in this static eight-control ceramics studio; avoid filler or claims of unsupported tooling.
+Master,277,scheduled-audit.yml,Not applicable,,No distinct maintained role in this static eight-control ceramics studio; avoid filler or claims of unsupported tooling.
+Master,278,post-deployment-tests.yml,Not applicable,,No distinct maintained role in this static eight-control ceramics studio; avoid filler or claims of unsupported tooling.
+Master,279,package.json,Keep,package.json,This project-specific file provides the relevant function without a duplicate.
+Master,280,package-lock.json,Keep,package-lock.json,This project-specific file provides the relevant function without a duplicate.
+Master,281,pnpm-lock.yaml,Not applicable,,"Only native browser modules, Node/npm tooling and GitHub Pages are maintained; no separate platform toolchain."
+Master,282,yarn.lock,Not applicable,,"Only native browser modules, Node/npm tooling and GitHub Pages are maintained; no separate platform toolchain."
+Master,283,bun.lock,Not applicable,,"Only native browser modules, Node/npm tooling and GitHub Pages are maintained; no separate platform toolchain."
+Master,284,pnpm-workspace.yaml,Not applicable,,"Only native browser modules, Node/npm tooling and GitHub Pages are maintained; no separate platform toolchain."
+Master,285,vite.config.ts,Not applicable,,"Do not add an unadopted build, formatter or coverage system; package contracts and real Chromium tests cover maintained behavior."
+Master,286,webpack.config.js,Not applicable,,"Do not add an unadopted build, formatter or coverage system; package contracts and real Chromium tests cover maintained behavior."
+Master,287,rollup.config.js,Not applicable,,"Do not add an unadopted build, formatter or coverage system; package contracts and real Chromium tests cover maintained behavior."
+Master,288,tsup.config.ts,Not applicable,,No distinct maintained role in this static eight-control ceramics studio; avoid filler or claims of unsupported tooling.
+Master,289,babel.config.js,Not applicable,,No distinct maintained role in this static eight-control ceramics studio; avoid filler or claims of unsupported tooling.
+Master,290,postcss.config.js,Not applicable,,No distinct maintained role in this static eight-control ceramics studio; avoid filler or claims of unsupported tooling.
+Master,291,tailwind.config.js,Not applicable,,No distinct maintained role in this static eight-control ceramics studio; avoid filler or claims of unsupported tooling.
+Master,292,next.config.js,Not applicable,,No distinct maintained role in this static eight-control ceramics studio; avoid filler or claims of unsupported tooling.
+Master,293,astro.config.mjs,Not applicable,,No distinct maintained role in this static eight-control ceramics studio; avoid filler or claims of unsupported tooling.
+Master,294,turbo.json,Not applicable,,No distinct maintained role in this static eight-control ceramics studio; avoid filler or claims of unsupported tooling.
+Master,295,nx.json,Not applicable,,No distinct maintained role in this static eight-control ceramics studio; avoid filler or claims of unsupported tooling.
+Master,296,Makefile,Not applicable,,No distinct maintained role in this static eight-control ceramics studio; avoid filler or claims of unsupported tooling.
+Master,297,pyproject.toml,Not applicable,,No distinct maintained role in this static eight-control ceramics studio; avoid filler or claims of unsupported tooling.
+Master,298,requirements.txt,Not applicable,,No distinct maintained role in this static eight-control ceramics studio; avoid filler or claims of unsupported tooling.
+Master,299,requirements-dev.txt,Not applicable,,No distinct maintained role in this static eight-control ceramics studio; avoid filler or claims of unsupported tooling.
+Master,300,uv.lock,Not applicable,,"The procedural Canvas studio is an illustrative interface, not a materials experiment, learning model or dataset."
+Master,301,Cargo.toml,Not applicable,,"Only native browser modules, Node/npm tooling and GitHub Pages are maintained; no separate platform toolchain."
+Master,302,Cargo.lock,Not applicable,,"Only native browser modules, Node/npm tooling and GitHub Pages are maintained; no separate platform toolchain."
+Master,303,go.mod,Not applicable,,"Only native browser modules, Node/npm tooling and GitHub Pages are maintained; no separate platform toolchain."
+Master,304,go.sum,Not applicable,,"Only native browser modules, Node/npm tooling and GitHub Pages are maintained; no separate platform toolchain."
+Master,305,pom.xml,Not applicable,,No distinct maintained role in this static eight-control ceramics studio; avoid filler or claims of unsupported tooling.
+Master,306,build.gradle,Not applicable,,"Only native browser modules, Node/npm tooling and GitHub Pages are maintained; no separate platform toolchain."
+Master,307,jsr.json,Not applicable,,No distinct maintained role in this static eight-control ceramics studio; avoid filler or claims of unsupported tooling.
+Master,308,deno.json,Not applicable,,No distinct maintained role in this static eight-control ceramics studio; avoid filler or claims of unsupported tooling.
+Master,309,RELEASING.md,Not applicable,,No distinct maintained role in this static eight-control ceramics studio; avoid filler or claims of unsupported tooling.
+Master,310,MIGRATION.md,Not applicable,,"This static simulated ceramics studio has no backend, persistent user data, physical kiln integration, or infrastructure credentials."
+Master,311,UPGRADING.md,Not applicable,,No distinct maintained role in this static eight-control ceramics studio; avoid filler or claims of unsupported tooling.
+Master,312,DEPRECATION.md,Not applicable,,No distinct maintained role in this static eight-control ceramics studio; avoid filler or claims of unsupported tooling.
+Master,313,docs/releases/RELEASE_PROCESS.md,Not applicable,,No distinct maintained role in this static eight-control ceramics studio; avoid filler or claims of unsupported tooling.
+Master,314,docs/releases/RELEASE_CHECKLIST.md,Not applicable,,No distinct maintained role in this static eight-control ceramics studio; avoid filler or claims of unsupported tooling.
+Master,315,docs/releases/VERSIONING.md,Not applicable,,No distinct maintained role in this static eight-control ceramics studio; avoid filler or claims of unsupported tooling.
+Master,316,docs/releases/DISTRIBUTION.md,Not applicable,,No distinct maintained role in this static eight-control ceramics studio; avoid filler or claims of unsupported tooling.
+Master,317,docs/releases/PUBLISHING_NPM.md,Not applicable,,No distinct maintained role in this static eight-control ceramics studio; avoid filler or claims of unsupported tooling.
+Master,318,docs/releases/PUBLISHING_PYPI.md,Not applicable,,No distinct maintained role in this static eight-control ceramics studio; avoid filler or claims of unsupported tooling.
+Master,319,docs/releases/PUBLISHING_JSR.md,Not applicable,,No distinct maintained role in this static eight-control ceramics studio; avoid filler or claims of unsupported tooling.
+Master,320,docs/releases/PUBLISHING_DOCKER.md,Not applicable,,"This static simulated ceramics studio has no backend, persistent user data, physical kiln integration, or infrastructure credentials."
+Master,321,docs/releases/GITHUB_RELEASES.md,Not applicable,,No distinct maintained role in this static eight-control ceramics studio; avoid filler or claims of unsupported tooling.
+Master,322,docs/releases/ROLLBACK.md,Not applicable,,No distinct maintained role in this static eight-control ceramics studio; avoid filler or claims of unsupported tooling.
+Master,323,docs/releases/BACKWARD_COMPATIBILITY.md,Not applicable,,No distinct maintained role in this static eight-control ceramics studio; avoid filler or claims of unsupported tooling.
+Master,324,.changeset/config.json,Not applicable,,No distinct maintained role in this static eight-control ceramics studio; avoid filler or claims of unsupported tooling.
+Master,325,.changeset/README.md,Not applicable,,No distinct maintained role in this static eight-control ceramics studio; avoid filler or claims of unsupported tooling.
+Master,326,.releaserc.json,Not applicable,,No distinct maintained role in this static eight-control ceramics studio; avoid filler or claims of unsupported tooling.
+Master,327,release-please-config.json,Not applicable,,No distinct maintained role in this static eight-control ceramics studio; avoid filler or claims of unsupported tooling.
+Master,328,.release-please-manifest.json,Not applicable,,No distinct maintained role in this static eight-control ceramics studio; avoid filler or claims of unsupported tooling.
+Master,329,.github/release-drafter.yml,Not applicable,,No distinct maintained role in this static eight-control ceramics studio; avoid filler or claims of unsupported tooling.
+Master,330,.goreleaser.yml,Not applicable,,No distinct maintained role in this static eight-control ceramics studio; avoid filler or claims of unsupported tooling.
+Master,331,docs/releases/ARTIFACT_SIGNING.md,Not applicable,,No distinct maintained role in this static eight-control ceramics studio; avoid filler or claims of unsupported tooling.
+Master,332,docs/releases/PROVENANCE.md,Not applicable,,No distinct maintained role in this static eight-control ceramics studio; avoid filler or claims of unsupported tooling.
+Master,333,Dockerfile,Not applicable,,"This static simulated ceramics studio has no backend, persistent user data, physical kiln integration, or infrastructure credentials."
+Master,334,Dockerfile.dev,Not applicable,,"This static simulated ceramics studio has no backend, persistent user data, physical kiln integration, or infrastructure credentials."
+Master,335,compose.yml,Not applicable,,No distinct maintained role in this static eight-control ceramics studio; avoid filler or claims of unsupported tooling.
+Master,336,compose.prod.yml,Not applicable,,No distinct maintained role in this static eight-control ceramics studio; avoid filler or claims of unsupported tooling.
+Master,337,vercel.json,Not applicable,,No distinct maintained role in this static eight-control ceramics studio; avoid filler or claims of unsupported tooling.
+Master,338,netlify.toml,Not applicable,,No distinct maintained role in this static eight-control ceramics studio; avoid filler or claims of unsupported tooling.
+Master,339,render.yaml,Not applicable,,No distinct maintained role in this static eight-control ceramics studio; avoid filler or claims of unsupported tooling.
+Master,340,railway.toml,Not applicable,,No distinct maintained role in this static eight-control ceramics studio; avoid filler or claims of unsupported tooling.
+Master,341,fly.toml,Not applicable,,No distinct maintained role in this static eight-control ceramics studio; avoid filler or claims of unsupported tooling.
+Master,342,wrangler.toml,Not applicable,,No distinct maintained role in this static eight-control ceramics studio; avoid filler or claims of unsupported tooling.
+Master,343,nginx.conf,Not applicable,,No distinct maintained role in this static eight-control ceramics studio; avoid filler or claims of unsupported tooling.
+Master,344,Caddyfile,Not applicable,,No distinct maintained role in this static eight-control ceramics studio; avoid filler or claims of unsupported tooling.
+Master,345,Procfile,Not applicable,,No distinct maintained role in this static eight-control ceramics studio; avoid filler or claims of unsupported tooling.
+Master,346,public/CNAME,Not applicable,,No distinct maintained role in this static eight-control ceramics studio; avoid filler or claims of unsupported tooling.
+Master,347,public/.nojekyll,Not applicable,,No distinct maintained role in this static eight-control ceramics studio; avoid filler or claims of unsupported tooling.
+Master,348,.devcontainer/devcontainer.json,Not applicable,,No distinct maintained role in this static eight-control ceramics studio; avoid filler or claims of unsupported tooling.
+Master,349,.devcontainer/Dockerfile,Not applicable,,"This static simulated ceramics studio has no backend, persistent user data, physical kiln integration, or infrastructure credentials."
+Master,350,infra/terraform/main.tf,Not applicable,,"This static simulated ceramics studio has no backend, persistent user data, physical kiln integration, or infrastructure credentials."
+Master,351,infra/terraform/variables.tf,Not applicable,,"This static simulated ceramics studio has no backend, persistent user data, physical kiln integration, or infrastructure credentials."
+Master,352,infra/terraform/outputs.tf,Not applicable,,"This static simulated ceramics studio has no backend, persistent user data, physical kiln integration, or infrastructure credentials."
+Master,353,infra/kubernetes/deployment.yaml,Not applicable,,"This static simulated ceramics studio has no backend, persistent user data, physical kiln integration, or infrastructure credentials."
+Master,354,infra/kubernetes/service.yaml,Not applicable,,"This static simulated ceramics studio has no backend, persistent user data, physical kiln integration, or infrastructure credentials."
+Master,355,infra/kubernetes/ingress.yaml,Not applicable,,"This static simulated ceramics studio has no backend, persistent user data, physical kiln integration, or infrastructure credentials."
+Master,356,infra/kubernetes/configmap.yaml,Not applicable,,"This static simulated ceramics studio has no backend, persistent user data, physical kiln integration, or infrastructure credentials."
+Master,357,infra/helm/Chart.yaml,Not applicable,,"This static simulated ceramics studio has no backend, persistent user data, physical kiln integration, or infrastructure credentials."
+Master,358,infra/helm/values.yaml,Not applicable,,"This static simulated ceramics studio has no backend, persistent user data, physical kiln integration, or infrastructure credentials."
+Master,359,docs/deployment/DEPLOYMENT.md,Not applicable,,No distinct maintained role in this static eight-control ceramics studio; avoid filler or claims of unsupported tooling.
+Master,360,docs/deployment/GITHUB_PAGES.md,Improve,README.md,This project-specific file provides the relevant function without a duplicate.
+Master,361,docs/deployment/DOCKER.md,Not applicable,,"This static simulated ceramics studio has no backend, persistent user data, physical kiln integration, or infrastructure credentials."
+Master,362,docs/deployment/CLOUD_DEPLOYMENT.md,Not applicable,,No distinct maintained role in this static eight-control ceramics studio; avoid filler or claims of unsupported tooling.
+Master,363,docs/deployment/PRODUCTION_SETUP.md,Not applicable,,No distinct maintained role in this static eight-control ceramics studio; avoid filler or claims of unsupported tooling.
+Master,364,docs/deployment/CI_CD.md,Not applicable,,No distinct maintained role in this static eight-control ceramics studio; avoid filler or claims of unsupported tooling.
+Master,365,docs/deployment/DISASTER_RECOVERY.md,Not applicable,,No distinct maintained role in this static eight-control ceramics studio; avoid filler or claims of unsupported tooling.
+Master,366,docs/deployment/BACKUP_RESTORE.md,Not applicable,,No distinct maintained role in this static eight-control ceramics studio; avoid filler or claims of unsupported tooling.
+Master,367,docs/deployment/MONITORING.md,Not applicable,,No distinct maintained role in this static eight-control ceramics studio; avoid filler or claims of unsupported tooling.
+Master,368,docs/deployment/HEALTH_CHECKS.md,Not applicable,,No distinct maintained role in this static eight-control ceramics studio; avoid filler or claims of unsupported tooling.
+Master,369,public/robots.txt,Not applicable,,No distinct maintained role in this static eight-control ceramics studio; avoid filler or claims of unsupported tooling.
+Master,370,public/sitemap.xml,Not applicable,,No distinct maintained role in this static eight-control ceramics studio; avoid filler or claims of unsupported tooling.
+Master,371,public/manifest.webmanifest,Not applicable,,No distinct maintained role in this static eight-control ceramics studio; avoid filler or claims of unsupported tooling.
+Master,372,public/favicon.ico,Not applicable,,No distinct maintained role in this static eight-control ceramics studio; avoid filler or claims of unsupported tooling.
+Master,373,public/favicon.svg,Not applicable,,No distinct maintained role in this static eight-control ceramics studio; avoid filler or claims of unsupported tooling.
+Master,374,public/apple-touch-icon.png,Not applicable,,No distinct maintained role in this static eight-control ceramics studio; avoid filler or claims of unsupported tooling.
+Master,375,public/og-image.png,Not applicable,,No distinct maintained role in this static eight-control ceramics studio; avoid filler or claims of unsupported tooling.
+Master,376,public/twitter-card.png,Not applicable,,No distinct maintained role in this static eight-control ceramics studio; avoid filler or claims of unsupported tooling.
+Master,377,public/404.html,Not applicable,,No distinct maintained role in this static eight-control ceramics studio; avoid filler or claims of unsupported tooling.
+Master,378,public/llms.txt,Not applicable,,No distinct maintained role in this static eight-control ceramics studio; avoid filler or claims of unsupported tooling.
+Master,379,public/llms-full.txt,Not applicable,,No distinct maintained role in this static eight-control ceramics studio; avoid filler or claims of unsupported tooling.
+Master,380,public/humans.txt,Not applicable,,No distinct maintained role in this static eight-control ceramics studio; avoid filler or claims of unsupported tooling.
+Master,381,public/.well-known/assetlinks.json,Not applicable,,No distinct maintained role in this static eight-control ceramics studio; avoid filler or claims of unsupported tooling.
+Master,382,assets/branding/logo.svg,Not applicable,,No distinct maintained role in this static eight-control ceramics studio; avoid filler or claims of unsupported tooling.
+Master,383,assets/branding/logo-dark.svg,Not applicable,,No distinct maintained role in this static eight-control ceramics studio; avoid filler or claims of unsupported tooling.
+Master,384,assets/branding/logo-light.svg,Not applicable,,No distinct maintained role in this static eight-control ceramics studio; avoid filler or claims of unsupported tooling.
+Master,385,assets/branding/banner.png,Not applicable,,No distinct maintained role in this static eight-control ceramics studio; avoid filler or claims of unsupported tooling.
+Master,386,assets/branding/social-preview.png,Not applicable,,No distinct maintained role in this static eight-control ceramics studio; avoid filler or claims of unsupported tooling.
+Master,387,assets/branding/brand-kit.md,Not applicable,,No distinct maintained role in this static eight-control ceramics studio; avoid filler or claims of unsupported tooling.
+Master,388,docs/marketing/SEO.md,Not applicable,,No distinct maintained role in this static eight-control ceramics studio; avoid filler or claims of unsupported tooling.
+Master,389,docs/marketing/KEYWORDS.md,Not applicable,,No distinct maintained role in this static eight-control ceramics studio; avoid filler or claims of unsupported tooling.
+Master,390,docs/marketing/PROJECT_DESCRIPTION.md,Not applicable,,No distinct maintained role in this static eight-control ceramics studio; avoid filler or claims of unsupported tooling.
+Master,391,docs/marketing/ANNOUNCEMENT.md,Not applicable,,No distinct maintained role in this static eight-control ceramics studio; avoid filler or claims of unsupported tooling.
+Master,392,docs/marketing/SHOWCASE.md,Not applicable,,No distinct maintained role in this static eight-control ceramics studio; avoid filler or claims of unsupported tooling.
+Master,393,docs/marketing/PRESS_KIT.md,Not applicable,,No distinct maintained role in this static eight-control ceramics studio; avoid filler or claims of unsupported tooling.
+Master,394,scripts/README.md,Not applicable,,No distinct maintained role in this static eight-control ceramics studio; avoid filler or claims of unsupported tooling.
+Master,395,scripts/setup.sh,Not applicable,,No distinct maintained role in this static eight-control ceramics studio; avoid filler or claims of unsupported tooling.
+Master,396,scripts/setup.ps1,Not applicable,,No distinct maintained role in this static eight-control ceramics studio; avoid filler or claims of unsupported tooling.
+Master,397,scripts/bootstrap.mjs,Not applicable,,No distinct maintained role in this static eight-control ceramics studio; avoid filler or claims of unsupported tooling.
+Master,398,scripts/build.mjs,Not applicable,,No distinct maintained role in this static eight-control ceramics studio; avoid filler or claims of unsupported tooling.
+Master,399,scripts/test.mjs,Not applicable,,No distinct maintained role in this static eight-control ceramics studio; avoid filler or claims of unsupported tooling.
+Master,400,scripts/lint.mjs,Not applicable,,"Do not add an unadopted build, formatter or coverage system; package contracts and real Chromium tests cover maintained behavior."
+Master,401,scripts/format.mjs,Not applicable,,"Do not add an unadopted build, formatter or coverage system; package contracts and real Chromium tests cover maintained behavior."
+Master,402,scripts/clean.mjs,Not applicable,,No distinct maintained role in this static eight-control ceramics studio; avoid filler or claims of unsupported tooling.
+Master,403,scripts/validate.mjs,Not applicable,,No distinct maintained role in this static eight-control ceramics studio; avoid filler or claims of unsupported tooling.
+Master,404,scripts/release.mjs,Not applicable,,No distinct maintained role in this static eight-control ceramics studio; avoid filler or claims of unsupported tooling.
+Master,405,scripts/publish.mjs,Not applicable,,No distinct maintained role in this static eight-control ceramics studio; avoid filler or claims of unsupported tooling.
+Master,406,scripts/deploy.mjs,Not applicable,,No distinct maintained role in this static eight-control ceramics studio; avoid filler or claims of unsupported tooling.
+Master,407,scripts/rollback.mjs,Not applicable,,No distinct maintained role in this static eight-control ceramics studio; avoid filler or claims of unsupported tooling.
+Master,408,scripts/generate-docs.mjs,Not applicable,,No distinct maintained role in this static eight-control ceramics studio; avoid filler or claims of unsupported tooling.
+Master,409,scripts/generate-changelog.mjs,Not applicable,,No distinct maintained role in this static eight-control ceramics studio; avoid filler or claims of unsupported tooling.
+Master,410,scripts/generate-sitemap.mjs,Not applicable,,No distinct maintained role in this static eight-control ceramics studio; avoid filler or claims of unsupported tooling.
+Master,411,scripts/generate-sbom.mjs,Not applicable,,No distinct maintained role in this static eight-control ceramics studio; avoid filler or claims of unsupported tooling.
+Master,412,scripts/check-links.mjs,Not applicable,,No distinct maintained role in this static eight-control ceramics studio; avoid filler or claims of unsupported tooling.
+Master,413,scripts/check-dependencies.mjs,Not applicable,,No distinct maintained role in this static eight-control ceramics studio; avoid filler or claims of unsupported tooling.
+Master,414,scripts/check-licenses.mjs,Not applicable,,Keep the existing author and MIT terms and referenced context; do not add a redundant file or invent a license claim.
+Master,415,scripts/check-accessibility.mjs,Not applicable,,No distinct maintained role in this static eight-control ceramics studio; avoid filler or claims of unsupported tooling.
+Master,416,scripts/check-performance.mjs,Not applicable,,No distinct maintained role in this static eight-control ceramics studio; avoid filler or claims of unsupported tooling.
+Master,417,scripts/verify-build.mjs,Not applicable,,No distinct maintained role in this static eight-control ceramics studio; avoid filler or claims of unsupported tooling.
+Master,418,scripts/verify-package.mjs,Not applicable,,No distinct maintained role in this static eight-control ceramics studio; avoid filler or claims of unsupported tooling.
+Master,419,scripts/verify-deployment.mjs,Not applicable,,No distinct maintained role in this static eight-control ceramics studio; avoid filler or claims of unsupported tooling.
+Master,420,scripts/verify-repository.mjs,Not applicable,,No distinct maintained role in this static eight-control ceramics studio; avoid filler or claims of unsupported tooling.
+Master,421,scripts/health-check.mjs,Not applicable,,No distinct maintained role in this static eight-control ceramics studio; avoid filler or claims of unsupported tooling.
+Master,422,scripts/backup.mjs,Not applicable,,No distinct maintained role in this static eight-control ceramics studio; avoid filler or claims of unsupported tooling.
+Master,423,scripts/restore.mjs,Not applicable,,No distinct maintained role in this static eight-control ceramics studio; avoid filler or claims of unsupported tooling.
+Master,424,scripts/update-metadata.mjs,Not applicable,,No distinct maintained role in this static eight-control ceramics studio; avoid filler or claims of unsupported tooling.
+Master,425,scripts/benchmark.mjs,Not applicable,,No distinct maintained role in this static eight-control ceramics studio; avoid filler or claims of unsupported tooling.
+Master,426,examples/README.md,Not applicable,,No distinct maintained role in this static eight-control ceramics studio; avoid filler or claims of unsupported tooling.
+Master,427,examples/basic/,Not applicable,,No distinct maintained role in this static eight-control ceramics studio; avoid filler or claims of unsupported tooling.
+Master,428,examples/advanced/,Not applicable,,No distinct maintained role in this static eight-control ceramics studio; avoid filler or claims of unsupported tooling.
+Master,429,examples/react/,Not applicable,,No distinct maintained role in this static eight-control ceramics studio; avoid filler or claims of unsupported tooling.
+Master,430,examples/vue/,Not applicable,,No distinct maintained role in this static eight-control ceramics studio; avoid filler or claims of unsupported tooling.
+Master,431,examples/angular/,Not applicable,,No distinct maintained role in this static eight-control ceramics studio; avoid filler or claims of unsupported tooling.
+Master,432,examples/svelte/,Not applicable,,No distinct maintained role in this static eight-control ceramics studio; avoid filler or claims of unsupported tooling.
+Master,433,examples/nextjs/,Not applicable,,No distinct maintained role in this static eight-control ceramics studio; avoid filler or claims of unsupported tooling.
+Master,434,examples/vanilla-js/,Not applicable,,No distinct maintained role in this static eight-control ceramics studio; avoid filler or claims of unsupported tooling.
+Master,435,examples/typescript/,Not applicable,,"Do not add an unadopted build, formatter or coverage system; package contracts and real Chromium tests cover maintained behavior."
+Master,436,examples/custom-theme/,Not applicable,,No distinct maintained role in this static eight-control ceramics studio; avoid filler or claims of unsupported tooling.
+Master,437,examples/integrations/,Not applicable,,No distinct maintained role in this static eight-control ceramics studio; avoid filler or claims of unsupported tooling.
+Master,438,examples/full-application/,Not applicable,,No distinct maintained role in this static eight-control ceramics studio; avoid filler or claims of unsupported tooling.
+Master,439,playground/README.md,Not applicable,,No distinct maintained role in this static eight-control ceramics studio; avoid filler or claims of unsupported tooling.
+Master,440,playground/,Not applicable,,No distinct maintained role in this static eight-control ceramics studio; avoid filler or claims of unsupported tooling.
+Master,441,demo/,Not applicable,,No distinct maintained role in this static eight-control ceramics studio; avoid filler or claims of unsupported tooling.
+Master,442,showcase/,Not applicable,,No distinct maintained role in this static eight-control ceramics studio; avoid filler or claims of unsupported tooling.
+Master,443,.storybook/main.ts,Not applicable,,"Do not add an unadopted build, formatter or coverage system; package contracts and real Chromium tests cover maintained behavior."
+Master,444,.storybook/preview.ts,Not applicable,,"Do not add an unadopted build, formatter or coverage system; package contracts and real Chromium tests cover maintained behavior."
+Master,445,.storybook/manager.ts,Not applicable,,"Do not add an unadopted build, formatter or coverage system; package contracts and real Chromium tests cover maintained behavior."
+Master,446,stories/,Not applicable,,No distinct maintained role in this static eight-control ceramics studio; avoid filler or claims of unsupported tooling.
+Master,447,templates/,Not applicable,,No distinct maintained role in this static eight-control ceramics studio; avoid filler or claims of unsupported tooling.
+Master,448,starter-kits/,Not applicable,,No distinct maintained role in this static eight-control ceramics studio; avoid filler or claims of unsupported tooling.
+Master,449,docs/performance/PERFORMANCE.md,Not applicable,,No distinct maintained role in this static eight-control ceramics studio; avoid filler or claims of unsupported tooling.
+Master,450,docs/performance/OPTIMIZATION.md,Not applicable,,No distinct maintained role in this static eight-control ceramics studio; avoid filler or claims of unsupported tooling.
+Master,451,docs/performance/BUNDLE_SIZE.md,Not applicable,,No distinct maintained role in this static eight-control ceramics studio; avoid filler or claims of unsupported tooling.
+Master,452,docs/performance/MEMORY_USAGE.md,Not applicable,,No distinct maintained role in this static eight-control ceramics studio; avoid filler or claims of unsupported tooling.
+Master,453,docs/performance/CACHING.md,Not applicable,,No distinct maintained role in this static eight-control ceramics studio; avoid filler or claims of unsupported tooling.
+Master,454,docs/performance/CORE_WEB_VITALS.md,Not applicable,,No distinct maintained role in this static eight-control ceramics studio; avoid filler or claims of unsupported tooling.
+Master,455,docs/performance/PERFORMANCE_BUDGET.md,Not applicable,,No distinct maintained role in this static eight-control ceramics studio; avoid filler or claims of unsupported tooling.
+Master,456,docs/operations/OBSERVABILITY.md,Not applicable,,No distinct maintained role in this static eight-control ceramics studio; avoid filler or claims of unsupported tooling.
+Master,457,docs/operations/LOGGING.md,Not applicable,,No distinct maintained role in this static eight-control ceramics studio; avoid filler or claims of unsupported tooling.
+Master,458,docs/operations/ALERTING.md,Not applicable,,No distinct maintained role in this static eight-control ceramics studio; avoid filler or claims of unsupported tooling.
+Master,459,docs/operations/ERROR_HANDLING.md,Not applicable,,No distinct maintained role in this static eight-control ceramics studio; avoid filler or claims of unsupported tooling.
+Master,460,docs/operations/SERVICE_LEVEL_OBJECTIVES.md,Not applicable,,No distinct maintained role in this static eight-control ceramics studio; avoid filler or claims of unsupported tooling.
+Master,461,docs/operations/RUNBOOK.md,Not applicable,,No distinct maintained role in this static eight-control ceramics studio; avoid filler or claims of unsupported tooling.
+Master,462,monitoring/prometheus.yml,Not applicable,,No distinct maintained role in this static eight-control ceramics studio; avoid filler or claims of unsupported tooling.
+Master,463,monitoring/alertmanager.yml,Not applicable,,No distinct maintained role in this static eight-control ceramics studio; avoid filler or claims of unsupported tooling.
+Master,464,monitoring/grafana/,Not applicable,,No distinct maintained role in this static eight-control ceramics studio; avoid filler or claims of unsupported tooling.
+Master,465,monitoring/opentelemetry.yaml,Not applicable,,No distinct maintained role in this static eight-control ceramics studio; avoid filler or claims of unsupported tooling.
+Master,466,size-limit.config.js,Not applicable,,No distinct maintained role in this static eight-control ceramics studio; avoid filler or claims of unsupported tooling.
+Master,467,bundlesize.config.json,Not applicable,,No distinct maintained role in this static eight-control ceramics studio; avoid filler or claims of unsupported tooling.
+Master,468,benchmarks/,Not applicable,,No distinct maintained role in this static eight-control ceramics studio; avoid filler or claims of unsupported tooling.
+Master,469,performance-budget.json,Not applicable,,No distinct maintained role in this static eight-control ceramics studio; avoid filler or claims of unsupported tooling.
+Master,470,reports/README.md,Not applicable,,No distinct maintained role in this static eight-control ceramics studio; avoid filler or claims of unsupported tooling.
+Master,471,reports/CODE_AUDIT.md,Not applicable,,No distinct maintained role in this static eight-control ceramics studio; avoid filler or claims of unsupported tooling.
+Master,472,reports/SECURITY_AUDIT.md,Not applicable,,No distinct maintained role in this static eight-control ceramics studio; avoid filler or claims of unsupported tooling.
+Master,473,reports/DEPENDENCY_AUDIT.md,Not applicable,,No distinct maintained role in this static eight-control ceramics studio; avoid filler or claims of unsupported tooling.
+Master,474,reports/LICENSE_AUDIT.md,Not applicable,,Keep the existing author and MIT terms and referenced context; do not add a redundant file or invent a license claim.
+Master,475,reports/ACCESSIBILITY_AUDIT.md,Not applicable,,No distinct maintained role in this static eight-control ceramics studio; avoid filler or claims of unsupported tooling.
+Master,476,reports/PERFORMANCE_AUDIT.md,Not applicable,,No distinct maintained role in this static eight-control ceramics studio; avoid filler or claims of unsupported tooling.
+Master,477,reports/BROWSER_AUDIT.md,Not applicable,,No distinct maintained role in this static eight-control ceramics studio; avoid filler or claims of unsupported tooling.
+Master,478,reports/RESPONSIVE_AUDIT.md,Not applicable,,No distinct maintained role in this static eight-control ceramics studio; avoid filler or claims of unsupported tooling.
+Master,479,reports/SEO_AUDIT.md,Not applicable,,No distinct maintained role in this static eight-control ceramics studio; avoid filler or claims of unsupported tooling.
+Master,480,reports/TEST_REPORT.md,Not applicable,,No distinct maintained role in this static eight-control ceramics studio; avoid filler or claims of unsupported tooling.
+Master,481,reports/COVERAGE_REPORT.md,Not applicable,,"Do not add an unadopted build, formatter or coverage system; package contracts and real Chromium tests cover maintained behavior."
+Master,482,reports/BUILD_REPORT.md,Not applicable,,No distinct maintained role in this static eight-control ceramics studio; avoid filler or claims of unsupported tooling.
+Master,483,reports/DEPLOYMENT_REPORT.md,Not applicable,,No distinct maintained role in this static eight-control ceramics studio; avoid filler or claims of unsupported tooling.
+Master,484,reports/PACKAGE_VALIDATION.md,Not applicable,,No distinct maintained role in this static eight-control ceramics studio; avoid filler or claims of unsupported tooling.
+Master,485,reports/COMPATIBILITY_REPORT.md,Not applicable,,No distinct maintained role in this static eight-control ceramics studio; avoid filler or claims of unsupported tooling.
+Master,486,reports/RELEASE_VERIFICATION.md,Not applicable,,No distinct maintained role in this static eight-control ceramics studio; avoid filler or claims of unsupported tooling.
+Master,487,reports/REPOSITORY_HEALTH.md,Not applicable,,No distinct maintained role in this static eight-control ceramics studio; avoid filler or claims of unsupported tooling.
+Master,488,reports/FINAL_VERIFICATION.md,Not applicable,,No distinct maintained role in this static eight-control ceramics studio; avoid filler or claims of unsupported tooling.
+Master,489,reports/QUALITY_SCORECARD.md,Not applicable,,No distinct maintained role in this static eight-control ceramics studio; avoid filler or claims of unsupported tooling.
+Master,490,docs/community/COMMUNITY.md,Not applicable,,No distinct maintained role in this static eight-control ceramics studio; avoid filler or claims of unsupported tooling.
+Master,491,docs/community/CONTRIBUTOR_GUIDE.md,Not applicable,,No distinct maintained role in this static eight-control ceramics studio; avoid filler or claims of unsupported tooling.
+Master,492,docs/community/MAINTAINER_GUIDE.md,Not applicable,,Keep the existing author and MIT terms and referenced context; do not add a redundant file or invent a license claim.
+Master,493,docs/community/FEATURE_PROPOSALS.md,Not applicable,,No distinct maintained role in this static eight-control ceramics studio; avoid filler or claims of unsupported tooling.
+Master,494,docs/community/DECISION_PROCESS.md,Not applicable,,No distinct maintained role in this static eight-control ceramics studio; avoid filler or claims of unsupported tooling.
+Master,495,docs/project/PROJECT_PLAN.md,Not applicable,,No distinct maintained role in this static eight-control ceramics studio; avoid filler or claims of unsupported tooling.
+Master,496,docs/project/MILESTONES.md,Not applicable,,No distinct maintained role in this static eight-control ceramics studio; avoid filler or claims of unsupported tooling.
+Master,497,docs/project/REQUIREMENTS.md,Not applicable,,No distinct maintained role in this static eight-control ceramics studio; avoid filler or claims of unsupported tooling.
+Master,498,docs/project/RISK_REGISTER.md,Not applicable,,No distinct maintained role in this static eight-control ceramics studio; avoid filler or claims of unsupported tooling.
+Master,499,docs/project/TECHNICAL_DEBT.md,Not applicable,,No distinct maintained role in this static eight-control ceramics studio; avoid filler or claims of unsupported tooling.
+Master,500,docs/project/FUTURE_ENHANCEMENTS.md,Not applicable,,No distinct maintained role in this static eight-control ceramics studio; avoid filler or claims of unsupported tooling.
+Master,501,docs/project/SUCCESS_CRITERIA.md,Not applicable,,No distinct maintained role in this static eight-control ceramics studio; avoid filler or claims of unsupported tooling.
+Master,502,docs/project/PROJECT_STATUS.md,Not applicable,,No distinct maintained role in this static eight-control ceramics studio; avoid filler or claims of unsupported tooling.
+Master,503,MODEL_CARD.md,Not applicable,,"The procedural Canvas studio is an illustrative interface, not a materials experiment, learning model or dataset."
+Master,504,DATASET_CARD.md,Not applicable,,"This static simulated ceramics studio has no backend, persistent user data, physical kiln integration, or infrastructure credentials."
+Master,505,docs/ml/METHODOLOGY.md,Not applicable,,"The procedural Canvas studio is an illustrative interface, not a materials experiment, learning model or dataset."
+Master,506,docs/ml/DATA_PREPROCESSING.md,Not applicable,,"The procedural Canvas studio is an illustrative interface, not a materials experiment, learning model or dataset."
+Master,507,docs/ml/FEATURE_ENGINEERING.md,Not applicable,,"The procedural Canvas studio is an illustrative interface, not a materials experiment, learning model or dataset."
+Master,508,docs/ml/MODEL_ARCHITECTURE.md,Not applicable,,"The procedural Canvas studio is an illustrative interface, not a materials experiment, learning model or dataset."
+Master,509,docs/ml/TRAINING.md,Not applicable,,"The procedural Canvas studio is an illustrative interface, not a materials experiment, learning model or dataset."
+Master,510,docs/ml/EVALUATION.md,Not applicable,,"The procedural Canvas studio is an illustrative interface, not a materials experiment, learning model or dataset."
+Master,511,docs/ml/REPRODUCIBILITY.md,Not applicable,,"The procedural Canvas studio is an illustrative interface, not a materials experiment, learning model or dataset."
+Master,512,docs/ml/EXPERIMENTS.md,Not applicable,,"The procedural Canvas studio is an illustrative interface, not a materials experiment, learning model or dataset."
+Master,513,docs/ml/ETHICAL_CONSIDERATIONS.md,Not applicable,,"The procedural Canvas studio is an illustrative interface, not a materials experiment, learning model or dataset."
+Master,514,docs/ml/MODEL_LIMITATIONS.md,Not applicable,,"The procedural Canvas studio is an illustrative interface, not a materials experiment, learning model or dataset."
+Master,515,docs/ml/INFERENCE.md,Not applicable,,"The procedural Canvas studio is an illustrative interface, not a materials experiment, learning model or dataset."
+Master,516,data/README.md,Not applicable,,No distinct maintained role in this static eight-control ceramics studio; avoid filler or claims of unsupported tooling.
+Master,517,models/README.md,Not applicable,,No distinct maintained role in this static eight-control ceramics studio; avoid filler or claims of unsupported tooling.
+Master,518,notebooks/,Not applicable,,No distinct maintained role in this static eight-control ceramics studio; avoid filler or claims of unsupported tooling.
+Master,519,experiments/,Not applicable,,No distinct maintained role in this static eight-control ceramics studio; avoid filler or claims of unsupported tooling.
+Master,520,configs/training.yaml,Not applicable,,"The procedural Canvas studio is an illustrative interface, not a materials experiment, learning model or dataset."
+Master,521,configs/inference.yaml,Not applicable,,No distinct maintained role in this static eight-control ceramics studio; avoid filler or claims of unsupported tooling.
+Master,522,dvc.yaml,Not applicable,,No distinct maintained role in this static eight-control ceramics studio; avoid filler or claims of unsupported tooling.
+Master,523,dvc.lock,Not applicable,,No distinct maintained role in this static eight-control ceramics studio; avoid filler or claims of unsupported tooling.
+Master,524,params.yaml,Not applicable,,No distinct maintained role in this static eight-control ceramics studio; avoid filler or claims of unsupported tooling.
+Master,525,tests/ml/,Not applicable,,"The procedural Canvas studio is an illustrative interface, not a materials experiment, learning model or dataset."
+Supplement,1,docs/DESIGN_SYSTEM.md,Not applicable,,No distinct maintained role in this static eight-control ceramics studio; avoid filler or claims of unsupported tooling.
+Supplement,2,docs/INTERACTION_SPEC.md,Keep,docs/MATERIALS.md,This project-specific file provides the relevant function without a duplicate.
+Supplement,3,docs/ASSET_PIPELINE.md,Not applicable,,No distinct maintained role in this static eight-control ceramics studio; avoid filler or claims of unsupported tooling.
+Supplement,4,docs/BROWSER_SUPPORT.md,Not applicable,,No distinct maintained role in this static eight-control ceramics studio; avoid filler or claims of unsupported tooling.
+Supplement,5,docs/PERFORMANCE.md,Not applicable,,No distinct maintained role in this static eight-control ceramics studio; avoid filler or claims of unsupported tooling.
+Supplement,6,docs/BUNDLE_BUDGET.md,Not applicable,,No distinct maintained role in this static eight-control ceramics studio; avoid filler or claims of unsupported tooling.
+Supplement,7,docs/ERROR_REFERENCE.md,Not applicable,,No distinct maintained role in this static eight-control ceramics studio; avoid filler or claims of unsupported tooling.
+Supplement,8,docs/CONFIG_REFERENCE.md,Not applicable,,No distinct maintained role in this static eight-control ceramics studio; avoid filler or claims of unsupported tooling.
+Supplement,9,docs/SCHEMA_EVOLUTION.md,Not applicable,,No distinct maintained role in this static eight-control ceramics studio; avoid filler or claims of unsupported tooling.
+Supplement,10,docs/LOCALIZATION.md,Not applicable,,No distinct maintained role in this static eight-control ceramics studio; avoid filler or claims of unsupported tooling.
+Supplement,11,docs/DATA_RETENTION.md,Not applicable,,No distinct maintained role in this static eight-control ceramics studio; avoid filler or claims of unsupported tooling.
+Supplement,12,docs/BACKUP_RESTORE.md,Not applicable,,No distinct maintained role in this static eight-control ceramics studio; avoid filler or claims of unsupported tooling.
+Supplement,13,docs/INCIDENT_RESPONSE.md,Not applicable,,No distinct maintained role in this static eight-control ceramics studio; avoid filler or claims of unsupported tooling.
+Supplement,14,docs/RESPONSIBLE_USE.md,Not applicable,,No distinct maintained role in this static eight-control ceramics studio; avoid filler or claims of unsupported tooling.
+Supplement,15,"docs/MODEL_CARD.md, docs/DATASET_CARD.md",Not applicable,,"This static simulated ceramics studio has no backend, persistent user data, physical kiln integration, or infrastructure credentials."
+Supplement,16,docs/REPRODUCIBILITY.md,Not applicable,,No distinct maintained role in this static eight-control ceramics studio; avoid filler or claims of unsupported tooling.
+Supplement,17,openapi.yaml,Not applicable,,"This static simulated ceramics studio has no backend, persistent user data, physical kiln integration, or infrastructure credentials."
+Supplement,18,schemas/*.schema.json,Not applicable,,No distinct maintained role in this static eight-control ceramics studio; avoid filler or claims of unsupported tooling.
+Supplement,19,custom-elements.json,Not applicable,,No distinct maintained role in this static eight-control ceramics studio; avoid filler or claims of unsupported tooling.
+Supplement,20,*.d.ts,Not applicable,,No distinct maintained role in this static eight-control ceramics studio; avoid filler or claims of unsupported tooling.
+Supplement,21,"registry.json, r/*.json",Not applicable,,No distinct maintained role in this static eight-control ceramics studio; avoid filler or claims of unsupported tooling.
+Supplement,22,components/<name>/README.md,Not applicable,,No distinct maintained role in this static eight-control ceramics studio; avoid filler or claims of unsupported tooling.
+Supplement,23,man/ or shell completions,Not applicable,,No distinct maintained role in this static eight-control ceramics studio; avoid filler or claims of unsupported tooling.
+Supplement,24,"SHA256SUMS, sbom.spdx.json",Not applicable,,No distinct maintained role in this static eight-control ceramics studio; avoid filler or claims of unsupported tooling.
+Supplement,25,"public/robots.txt, public/sitemap.xml",Not applicable,,No distinct maintained role in this static eight-control ceramics studio; avoid filler or claims of unsupported tooling.
+Supplement,26,"public/site.webmanifest, public icons",Not applicable,,No distinct maintained role in this static eight-control ceramics studio; avoid filler or claims of unsupported tooling.
+Supplement,27,.github/ISSUE_TEMPLATE/accessibility.yml,Add,.github/ISSUE_TEMPLATE/studio.yml,This project-specific file provides the relevant function without a duplicate.
+Supplement,28,.github/ISSUE_TEMPLATE/performance.yml,Not applicable,,The new studio form and existing private reporting are the appropriate surfaces; do not add a duplicate triage path.
+Supplement,29,.github/ISSUE_TEMPLATE/documentation.yml,Not applicable,,The new studio form and existing private reporting are the appropriate surfaces; do not add a duplicate triage path.
+Supplement,30,.github/ISSUE_TEMPLATE/integration.yml,Not applicable,,The new studio form and existing private reporting are the appropriate surfaces; do not add a duplicate triage path.
+Supplement,31,.github/release.yml,Not applicable,,No distinct maintained role in this static eight-control ceramics studio; avoid filler or claims of unsupported tooling.
+Supplement,32,.github/labels.yml,Not applicable,,The new studio form and existing private reporting are the appropriate surfaces; do not add a duplicate triage path.
+Supplement,33,.github/workflows/accessibility.yml,Not applicable,,No distinct maintained role in this static eight-control ceramics studio; avoid filler or claims of unsupported tooling.
+Supplement,34,.github/workflows/browser-matrix.yml,Not applicable,,No distinct maintained role in this static eight-control ceramics studio; avoid filler or claims of unsupported tooling.
+Supplement,35,.github/workflows/visual-regression.yml,Not applicable,,No distinct maintained role in this static eight-control ceramics studio; avoid filler or claims of unsupported tooling.
+Supplement,36,.github/workflows/package-smoke.yml,Not applicable,,No distinct maintained role in this static eight-control ceramics studio; avoid filler or claims of unsupported tooling.
+Supplement,37,.github/workflows/artifact-verification.yml,Not applicable,,No distinct maintained role in this static eight-control ceramics studio; avoid filler or claims of unsupported tooling.
+Supplement,38,.github/workflows/preview.yml,Not applicable,,No distinct maintained role in this static eight-control ceramics studio; avoid filler or claims of unsupported tooling.
+Supplement,39,.github/workflows/live-smoke.yml,Not applicable,,No distinct maintained role in this static eight-control ceramics studio; avoid filler or claims of unsupported tooling.
+Supplement,40,AGENTS.md,Not applicable,,No distinct maintained role in this static eight-control ceramics studio; avoid filler or claims of unsupported tooling.
+Supplement,41,PROJECT_HANDOFF.md,Not applicable,,No distinct maintained role in this static eight-control ceramics studio; avoid filler or claims of unsupported tooling.
+Supplement,42,.devcontainer/devcontainer.json,Not applicable,,No distinct maintained role in this static eight-control ceramics studio; avoid filler or claims of unsupported tooling.
+Supplement,43,scripts/check.sh or scripts/check.py,Not applicable,,No distinct maintained role in this static eight-control ceramics studio; avoid filler or claims of unsupported tooling.
+Supplement,44,"tests/fixtures/, tests/golden/",Not applicable,,No distinct maintained role in this static eight-control ceramics studio; avoid filler or claims of unsupported tooling.
+Supplement,45,"tests/contracts/, tests/migrations/",Not applicable,,"This static simulated ceramics studio has no backend, persistent user data, physical kiln integration, or infrastructure credentials."
+Supplement,46,"benchmarks/, docs/BASELINES.md",Not applicable,,No distinct maintained role in this static eight-control ceramics studio; avoid filler or claims of unsupported tooling.
+Supplement,47,.node-version or .nvmrc,Not applicable,,No distinct maintained role in this static eight-control ceramics studio; avoid filler or claims of unsupported tooling.
+Supplement,48,.python-version,Not applicable,,"The procedural Canvas studio is an illustrative interface, not a materials experiment, learning model or dataset."
+Supplement,49,engines / packageManager in package.json,Not applicable,,No distinct maintained role in this static eight-control ceramics studio; avoid filler or claims of unsupported tooling.
+Supplement,50,pnpm-workspace.yaml or npm workspaces,Not applicable,,"Only native browser modules, Node/npm tooling and GitHub Pages are maintained; no separate platform toolchain."
+Supplement,51,.changeset/config.json,Not applicable,,No distinct maintained role in this static eight-control ceramics studio; avoid filler or claims of unsupported tooling.
+Supplement,52,.npmignore or files in package.json,Not applicable,,No distinct maintained role in this static eight-control ceramics studio; avoid filler or claims of unsupported tooling.
+Supplement,53,py.typed,Not applicable,,No distinct maintained role in this static eight-control ceramics studio; avoid filler or claims of unsupported tooling.
+Supplement,54,MANIFEST.in,Not applicable,,No distinct maintained role in this static eight-control ceramics studio; avoid filler or claims of unsupported tooling.
+Supplement,55,constraints.txt,Not applicable,,No distinct maintained role in this static eight-control ceramics studio; avoid filler or claims of unsupported tooling.
+Supplement,56,config/defaults.example.toml,Not applicable,,No distinct maintained role in this static eight-control ceramics studio; avoid filler or claims of unsupported tooling.
+Supplement,57,.dockerignore,Not applicable,,"This static simulated ceramics studio has no backend, persistent user data, physical kiln integration, or infrastructure credentials."
+Supplement,58,docs/ENVIRONMENT_MATRIX.md,Not applicable,,No distinct maintained role in this static eight-control ceramics studio; avoid filler or claims of unsupported tooling.
+Supplement,59,docs/DISTRIBUTION.md,Improve,README.md,This project-specific file provides the relevant function without a duplicate.
+Supplement,60,docs/VERSIONING.md,Not applicable,,No distinct maintained role in this static eight-control ceramics studio; avoid filler or claims of unsupported tooling.
+Supplement,61,docs/RELEASE_CHECKLIST.md,Not applicable,,No distinct maintained role in this static eight-control ceramics studio; avoid filler or claims of unsupported tooling.
+Supplement,62,docs/ROLLBACK.md,Not applicable,,No distinct maintained role in this static eight-control ceramics studio; avoid filler or claims of unsupported tooling.
+Supplement,63,docs/DEPRECATIONS.md,Not applicable,,No distinct maintained role in this static eight-control ceramics studio; avoid filler or claims of unsupported tooling.
+Supplement,64,docs/VERIFICATION.md,Not applicable,,No distinct maintained role in this static eight-control ceramics studio; avoid filler or claims of unsupported tooling.
+Supplement,65,scripts/check-release-assets.py,Not applicable,,No distinct maintained role in this static eight-control ceramics studio; avoid filler or claims of unsupported tooling.
+Supplement,66,scripts/check-links.mjs,Not applicable,,No distinct maintained role in this static eight-control ceramics studio; avoid filler or claims of unsupported tooling.
+Supplement,67,scripts/check-package-exports.mjs,Not applicable,,No distinct maintained role in this static eight-control ceramics studio; avoid filler or claims of unsupported tooling.
+Supplement,68,scripts/check-doc-examples.py,Not applicable,,No distinct maintained role in this static eight-control ceramics studio; avoid filler or claims of unsupported tooling.
+Supplement,69,scripts/verify-live.mjs,Not applicable,,No distinct maintained role in this static eight-control ceramics studio; avoid filler or claims of unsupported tooling.
+Supplement,70,docs/RELEASE_DOWNLOADS.md,Not applicable,,No distinct maintained role in this static eight-control ceramics studio; avoid filler or claims of unsupported tooling.
+Supplement,71,docs/SECRETS_MANAGEMENT.md,Not applicable,,No distinct maintained role in this static eight-control ceramics studio; avoid filler or claims of unsupported tooling.
+Supplement,72,docs/PERMISSION_MATRIX.md,Not applicable,,No distinct maintained role in this static eight-control ceramics studio; avoid filler or claims of unsupported tooling.
+Supplement,73,docs/NETWORK_BOUNDARIES.md,Not applicable,,No distinct maintained role in this static eight-control ceramics studio; avoid filler or claims of unsupported tooling.
+Supplement,74,docs/LOGGING.md,Not applicable,,No distinct maintained role in this static eight-control ceramics studio; avoid filler or claims of unsupported tooling.
+Supplement,75,docs/SECURITY_DECISIONS.md,Not applicable,,No distinct maintained role in this static eight-control ceramics studio; avoid filler or claims of unsupported tooling.
+Supplement,76,docs/DEPENDENCY_POLICY.md,Not applicable,,No distinct maintained role in this static eight-control ceramics studio; avoid filler or claims of unsupported tooling.
+Supplement,77,docs/SECURITY_EXCEPTIONS.md,Not applicable,,No distinct maintained role in this static eight-control ceramics studio; avoid filler or claims of unsupported tooling.
+Supplement,78,docs/DATA_INVENTORY.md,Not applicable,,No distinct maintained role in this static eight-control ceramics studio; avoid filler or claims of unsupported tooling.
+Supplement,79,docs/ABUSE_REPORTING.md,Not applicable,,No distinct maintained role in this static eight-control ceramics studio; avoid filler or claims of unsupported tooling.
+Supplement,80,docs/SERVICE_DEPENDENCIES.md,Not applicable,,No distinct maintained role in this static eight-control ceramics studio; avoid filler or claims of unsupported tooling.
+Supplement,81,docs/MONITORING.md,Not applicable,,No distinct maintained role in this static eight-control ceramics studio; avoid filler or claims of unsupported tooling.
+Supplement,82,docs/runbooks/,Not applicable,,No distinct maintained role in this static eight-control ceramics studio; avoid filler or claims of unsupported tooling.
+Supplement,83,public/.well-known/security.txt,Not applicable,,No distinct maintained role in this static eight-control ceramics studio; avoid filler or claims of unsupported tooling.
+Supplement,84,.gitleaks.toml or equivalent scanner config,Not applicable,,No distinct maintained role in this static eight-control ceramics studio; avoid filler or claims of unsupported tooling.
+Supplement,85,docs/KEYBOARD_SHORTCUTS.md,Not applicable,,No distinct maintained role in this static eight-control ceramics studio; avoid filler or claims of unsupported tooling.
+Supplement,86,docs/EMPTY_ERROR_LOADING_STATES.md,Not applicable,,No distinct maintained role in this static eight-control ceramics studio; avoid filler or claims of unsupported tooling.
+Supplement,87,docs/CONTENT_GUIDELINES.md,Not applicable,,No distinct maintained role in this static eight-control ceramics studio; avoid filler or claims of unsupported tooling.
+Supplement,88,docs/ASSET_ALT_TEXT.md,Not applicable,,No distinct maintained role in this static eight-control ceramics studio; avoid filler or claims of unsupported tooling.
+Supplement,89,docs/REDUCED_MOTION.md,Keep,ACCESSIBILITY.md,This project-specific file provides the relevant function without a duplicate.
+Supplement,90,docs/INTERACTION_GALLERY.md,Not applicable,,No distinct maintained role in this static eight-control ceramics studio; avoid filler or claims of unsupported tooling.
+Supplement,91,playwright.config.ts or equivalent,Not applicable,,No distinct maintained role in this static eight-control ceramics studio; avoid filler or claims of unsupported tooling.
+Supplement,92,tests/a11y/,Not applicable,,No distinct maintained role in this static eight-control ceramics studio; avoid filler or claims of unsupported tooling.
+Supplement,93,tests/visual/,Not applicable,,No distinct maintained role in this static eight-control ceramics studio; avoid filler or claims of unsupported tooling.
+Supplement,94,tests/packaging/,Not applicable,,No distinct maintained role in this static eight-control ceramics studio; avoid filler or claims of unsupported tooling.
+Supplement,95,tests/offline/,Not applicable,,No distinct maintained role in this static eight-control ceramics studio; avoid filler or claims of unsupported tooling.
+Supplement,96,tests/fixtures/README.md,Not applicable,,No distinct maintained role in this static eight-control ceramics studio; avoid filler or claims of unsupported tooling.
+Supplement,97,migrations/ and migrations/README.md,Not applicable,,"This static simulated ceramics studio has no backend, persistent user data, physical kiln integration, or infrastructure credentials."
+Supplement,98,examples/minimal/,Not applicable,,No distinct maintained role in this static eight-control ceramics studio; avoid filler or claims of unsupported tooling.
+Supplement,99,examples/integration/,Not applicable,,No distinct maintained role in this static eight-control ceramics studio; avoid filler or claims of unsupported tooling.
+Supplement,100,docs/EXPORT_FORMATS.md,Not applicable,,"Do not add an unadopted build, formatter or coverage system; package contracts and real Chromium tests cover maintained behavior."
+Supplement,101,docs/REPLICATION_PACKAGE.md,Not applicable,,No distinct maintained role in this static eight-control ceramics studio; avoid filler or claims of unsupported tooling.
+Supplement,102,data/README.md,Not applicable,,No distinct maintained role in this static eight-control ceramics studio; avoid filler or claims of unsupported tooling.
+Supplement,103,models/README.md,Not applicable,,No distinct maintained role in this static eight-control ceramics studio; avoid filler or claims of unsupported tooling.
+Supplement,104,docs/RESOURCE_REQUIREMENTS.md,Not applicable,,No distinct maintained role in this static eight-control ceramics studio; avoid filler or claims of unsupported tooling.
+Supplement,105,docs/DESIGN_PROVENANCE.md,Not applicable,,No distinct maintained role in this static eight-control ceramics studio; avoid filler or claims of unsupported tooling.
+Supplement,106,docs/PUBLICATION_STATUS.md,Improve,README.md,This project-specific file provides the relevant function without a duplicate.
