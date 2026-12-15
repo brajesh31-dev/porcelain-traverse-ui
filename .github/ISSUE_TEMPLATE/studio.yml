@@ -1,0 +1,17 @@
+name: Studio behavior or accessibility issue
+description: Report a reproducible state, input, motion, or package problem.
+title: "[Studio] "
+body:
+  - type: input
+    id: demo
+    attributes:
+      label: Instrument and demo URL
+    validations:
+      required: true
+  - type: textarea
+    id: inputs
+    attributes:
+      label: Input, committed result and expected result
+      description: Include the browser, viewport, input method, motion preference and exact version.
+    validations:
+      required: true
